@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Візуальний гід по дизайну будинку</title>
+  <meta name="description" content="Візуальний гід по дизайну будинку: плани поверхів, кімнати, палітра і формула смаку.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader-arch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="loader-text"><span class="loader-phrase">зараз, зараз</span><span class="loader-dots" aria-hidden="true"><b>.</b><b>.</b><b>.</b></span></p>
+  </div>
+  <a class="skip" href="#main">Перейти до змісту</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Будинок · візуальний гід</a>
+      <nav class="site-nav" aria-label="Розділи"><a href="index.html">План і кімнати</a><a href="pro-nas/index.html">Анкета про нас</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="section" aria-labelledby="intro-title">
+      <h1 id="intro-title">Візуальний гід по дизайну будинку</h1>
+      <p class="lead">Тут зібрано, як ми бачимо кожну кімнату: настрій, палітру, матеріали і фото-референси з нашими коментарями. Але ми самі не знаємо, що нам подобається, а тим більше, як це все поєднати. Good luck <span class="lead-cat-wrap" tabindex="0"><img class="lead-cat" src="assets/img/good-luck-cat.jpg" alt="кіт, що сміється" width="120" height="120"><img class="lead-cat-big" src="assets/img/good-luck-cat-big.jpg" alt="" aria-hidden="true" width="472" height="570"></span></p>
+    </section>
+
+    <section class="section about-teaser" aria-labelledby="about-title">
+      <div class="section-head">
+        <h2 id="about-title">Анкета про нас</h2>
+        <a class="btn btn--ghost" href="pro-nas/index.html">Уся анкета →</a>
+      </div>
+      <ul class="facts" id="about-summary"></ul>
+    </section>
+
+    <section class="section" aria-labelledby="plan-title">
+      <div class="section-head">
+        <h2 id="plan-title">План будинку</h2>
+        <div class="floor-tabs" id="floor-tabs" role="tablist" aria-label="Поверх"></div>
+      </div>
+      <div class="plan-frame">
+        <div id="plan"><p class="empty">Завантаження плану…</p></div>
+      </div>
+      <p class="plan-caption" id="plan-caption">Натисніть на кімнату, щоб відкрити її сторінку.</p>
+    </section>
+
+    <section class="section" aria-labelledby="rooms-title">
+      <div class="section-head">
+        <h2 id="rooms-title">Кімнати</h2>
+      </div>
+      <ul class="room-grid" id="rooms"></ul>
+    </section>
+
+    <section class="section" aria-labelledby="palette-title">
+      <div class="section-head">
+        <h2 id="palette-title">Загальна палітра будинку</h2>
+      </div>
+      <p class="muted" id="palette-note"></p>
+      <ul class="swatches" id="palette"></ul>
+    </section>
+
+    <section class="section" aria-labelledby="taste-title">
+      <h2 id="taste-title">Формула смаку</h2>
+      <p class="muted" id="taste-intro"></p>
+      <ol class="formula" id="formula"></ol>
+
+      <div class="section-head" style="margin-top:32px">
+        <h3 id="styles-title">Стилі 2026, які розглядаємо</h3>
+      </div>
+      <p class="muted small" id="styles-note"></p>
+      <ul class="styles" id="styles"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-end">Всьо.</div>
+  </footer>
+
+  <script src="data/bundle.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
