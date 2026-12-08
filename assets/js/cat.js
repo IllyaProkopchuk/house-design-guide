@@ -53,6 +53,7 @@
 
   var TALK_MS = 5200;
   var ENTER_MS = 3600;   // скільки висить фраза, яку кіт каже, коли заходить у кімнату
+  var ROAD_MS = 4200;    // скільки висить жарт, який кіт каже на ходу між кімнатами
   var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var cur = null;        // кіт на поточному плані
   var lastFloor = null;  // поверх, де кіт був до перемикання вкладки
@@ -204,6 +205,7 @@
     var base = plan.width * 0.048 / 100, scale = base, speed = plan.width * 0.11;
     var dir = 1, path = null, idx = 0, at = null, target = null, from = null;
     var raf = 0, last = 0, timer = 0, talkTimer = 0, hopTimer = 0, talking = false, width = 0;
+    var follow = false;    // бульбашка їде слідом за котом, поки він біжить
 
     // Після перемикання поверху кіт приходить сходами; інакше — з випадкової кімнати.
     var calm = spots.filter(function (s) { return !s.peek; });
@@ -237,6 +239,12 @@
       path = route(at, target, hub).slice(1);
       idx = 0;
       run();
+      // Біжить в іншу кімнату — по дорозі вкидає жарт.
+      if (from.room !== target.room) {
+        say(pickJoke(''), true);
+        clearTimeout(talkTimer);
+        talkTimer = setTimeout(hush, ROAD_MS);
+      }
     }
     function run() {
       sitting(false);
@@ -259,6 +267,7 @@
         }
       }
       place();
+      if (follow) aim();
       if (path) { raf = requestAnimationFrame(frame); return; }
       at = target; target = null;
       // До закритої кімнати кіт сідає мордою до дверей.
@@ -284,14 +293,20 @@
       else timer = setTimeout(walk, rnd(900, 2200));
     }
 
-    function say(text) {
+    function say(text, moving) {
       bubble.textContent = '';
       var b = document.createElement('b');
       b.textContent = 'Мяу!';
       bubble.appendChild(b);
       bubble.appendChild(document.createTextNode(' ' + text));
       bubble.classList.add('is-on');
-      var hr = host.getBoundingClientRect(), cr = el.querySelector('.cat-sit').getBoundingClientRect();
+      follow = !!moving;
+      aim();
+    }
+    // Ставить бульбашку над котом (або під ним, якщо згори не вміщається).
+    function aim() {
+      var pose = el.querySelector(el.classList.contains('is-sitting') ? '.cat-sit' : '.cat-run');
+      var hr = host.getBoundingClientRect(), cr = pose.getBoundingClientRect();
       var bw = bubble.offsetWidth, bh = bubble.offsetHeight;
       var cx = cr.left + cr.width / 2 - hr.left, top = cr.top - hr.top;
       var left = Math.max(8, Math.min(hr.width - bw - 8, cx - bw / 2));
@@ -303,6 +318,7 @@
     }
     function hush() {
       talking = false;
+      follow = false;
       bubble.classList.remove('is-on');
     }
     function poke(e) {
