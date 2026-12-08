@@ -36,22 +36,23 @@
     'Перевірила плитку лапами. Холодна. Пишу в бриф.',
     'Нічого ще не вирішено? Чудово: сплю де хочу.'
   ];
-  // Жарт про кімнату, де кіт зараз сидить.
+  // Фрази про кімнату: кіт каже одну, коли заходить у кімнату, і інколи на клік, коли там сидить.
   var ROOM_JOKES = {
-    zal: 'Зал великий. Ідеально для забігу о четвертій ранку.',
-    peredpokii: 'Передпокій: звідси найкраще чути, як шурхотить пакет.',
-    gostova: 'Гостьова — це кімната, де я ховаюся від гостей.',
-    tualet: 'Я сюди просто зазирнула. Не дивіться так.',
-    skhody: 'Сходи вже протестувала: о третій ночі, двічі.',
-    spalnia: 'Ліжко ще не обрали, а мій бік уже зайнятий.',
-    dytiacha: 'Дитяча — моя друга улюблена. Тут іграшки!',
-    kabinet: 'Кабінет поки в дитячій. А я — на клавіатурі.',
-    vanna: 'У ванній я лише інспекторка. Воду не пропонувати.',
-    pralnia: 'У пральні тепло. Голосую за пральню. Хвостом.',
-    locked: 'Кімната 16.6 зачинена. Навіть для мене. Образа.'
+    zal: ['Зал великий. Ідеально для забігу о четвертій ранку.', 'Кухня поруч. Випадковість? Не думаю.', 'Стіл обідній. Я сідаю в центрі. Як ваза.'],
+    peredpokii: ['Передпокій: звідси найкраще чути, як шурхотить пакет.', 'Тут я зустрічаю всіх. І взуття теж.', 'Килимок біля дверей — мій. Без обговорень.'],
+    gostova: ['Гостьова — це кімната, де я ховаюся від гостей.', 'Гостей нема, отже, кімната моя.', 'Тут тихо. Ідеально для денного сну номер чотири.'],
+    tualet: ['Я сюди просто зазирнула. Не дивіться так.', 'Мене тут не було. Папір сам розмотався.', 'Найменша кімната. Найбільші таємниці.'],
+    skhody: ['Сходи вже протестувала: о третій ночі, двічі.', 'Сходинки рахую щодня. Щоразу виходить інакше.', 'Нагору біжу як блискавка. Вниз — як королева.'],
+    spalnia: ['Ліжко ще не обрали, а мій бік уже зайнятий.', 'О п’ятій ранку тут подають сніданок. Мені.', 'Всі подушки тут мої. Одну можу позичити.'],
+    dytiacha: ['Дитяча — моя друга улюблена. Тут іграшки!', 'Тут найкращі коробки з-під іграшок.', 'Дитяча й кабінет разом? Я теж тут працюю. Сплю.'],
+    kabinet: ['Кабінет поки в дитячій. А я — на клавіатурі.', 'Ілля працює. Я лягаю на ноутбук. Командна робота.', 'Тут найтепліший ноутбук у домі.'],
+    vanna: ['У ванній я лише інспекторка. Воду не пропонувати.', 'Я тут тільки п’ю з крана. Елегантно.', 'Мокро. Чому люди роблять це добровільно?'],
+    pralnia: ['У пральні тепло. Голосую за пральню. Хвостом.', 'Пральна машина гуде — я медитую.', 'Чиста білизна? Зараз буде з шерстю.'],
+    locked: ['Кімната 16.6 зачинена. Навіть для мене. Образа.', 'Шкряб-шкряб. Відчиніть, я тільки подивлюсь.', '16.6 — секретний рівень. Ще не прокачалась.']
   };
 
   var TALK_MS = 5200;
+  var ENTER_MS = 3600;   // скільки висить фраза, яку кіт каже, коли заходить у кімнату
   var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var cur = null;        // кіт на поточному плані
   var lastFloor = null;  // поверх, де кіт був до перемикання вкладки
@@ -156,10 +157,16 @@
   }
 
   /* ---------- жарти ---------- */
-  var bag = [], lastJoke = '';
-  function pickJoke(slug) {
+  var bag = [], lastJoke = '', roomTurn = {};
+  // Фрази кімнати йдуть по колу, тож при кожному вході звучить наступна.
+  function roomLine(slug) {
     var own = ROOM_JOKES[slug];
-    if (own && own !== lastJoke && Math.random() < (slug === 'locked' ? 0.7 : 0.4)) return (lastJoke = own);
+    if (!own) return '';
+    var i = roomTurn[slug] = ((roomTurn[slug] === undefined ? Math.floor(Math.random() * own.length) - 1 : roomTurn[slug]) + 1) % own.length;
+    return (lastJoke = own[i]);
+  }
+  function pickJoke(slug) {
+    if (ROOM_JOKES[slug] && Math.random() < (slug === 'locked' ? 0.7 : 0.4)) return roomLine(slug);
     if (!bag.length) {
       bag = JOKES.slice();
       for (var i = bag.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = bag[i]; bag[i] = bag[j]; bag[j] = t; }
@@ -195,7 +202,7 @@
     svg.insertAdjacentHTML('beforeend', catMarkup());
     var el = svg.lastElementChild, flip = el.firstChild;
     var base = plan.width * 0.048 / 100, scale = base, speed = plan.width * 0.11;
-    var dir = 1, path = null, idx = 0, at = null, target = null;
+    var dir = 1, path = null, idx = 0, at = null, target = null, from = null;
     var raf = 0, last = 0, timer = 0, talkTimer = 0, hopTimer = 0, talking = false, width = 0;
 
     // Після перемикання поверху кіт приходить сходами; інакше — з випадкової кімнати.
@@ -226,6 +233,7 @@
     }
     function walk() {
       target = next();
+      from = at;
       path = route(at, target, hub).slice(1);
       idx = 0;
       run();
@@ -256,7 +264,14 @@
       // До закритої кімнати кіт сідає мордою до дверей.
       if (at.peek) { dir = 1; place(); }
       sitting(true);
-      timer = setTimeout(walk, rnd(2600, 5600));
+      // Зайшла в іншу кімнату — коментує її і не біжить далі, поки фраза на екрані.
+      var talks = from && from.room !== at.room && ROOM_JOKES[at.slug];
+      if (talks) {
+        say(roomLine(at.slug));
+        clearTimeout(talkTimer);
+        talkTimer = setTimeout(hush, ENTER_MS);
+      }
+      timer = setTimeout(walk, talks ? rnd(ENTER_MS + 500, 6200) : rnd(2600, 5600));
     }
     function stop() {
       if (raf) cancelAnimationFrame(raf);
@@ -321,7 +336,7 @@
 
     cur = {
       // Бульбашка прив'язана до пікселів екрана: після зміни ширини плану її ховаємо.
-      rescale: function () { if (rescale() && talking) hush(); },
+      rescale: function () { if (rescale()) hush(); },
       visibility: function (hidden) {
         if (hidden) stop();
         else if (!talking) resume();
