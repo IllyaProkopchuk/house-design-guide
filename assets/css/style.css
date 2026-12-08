@@ -826,6 +826,10 @@ main.wrap { padding-top: 56px; padding-bottom: 110px; }
 .loader-arch { border-width: 1px; border-color: var(--walnut); }
 .loader-text { font-style: italic; font-size: 1.5rem; color: var(--walnut-deep); }
 
+/* кімната без власної зони (кабінет тимчасово в дитячій) */
+.room-note { margin: 10px 0 0; color: var(--brass); font-family: var(--font-sans); text-transform: uppercase; letter-spacing: var(--track); font-size: .72rem; font-weight: 600; }
+.plan-svg .plan-marker { fill: var(--zone); fill-opacity: .85; stroke: #fff; stroke-width: 4; }
+
 /* телефон */
 @media (max-width: 560px) {
   .section { margin-top: 72px; }

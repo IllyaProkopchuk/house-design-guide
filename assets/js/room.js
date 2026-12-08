@@ -44,7 +44,7 @@
     var mat = c.materials || {};
     var html = [];
 
-    html.push('<header class="room-head"><h1>' + esc(room.name) + '</h1></header>');
+    html.push('<header class="room-head"><h1>' + esc(room.name) + '</h1>' + (room.note ? '<p class="room-note">' + esc(room.note) + '</p>' : '') + '</header>');
 
     // Головне коротко: 3–4 рядки, які можна прочитати за кілька секунд
     if ((c.summary || []).length) {

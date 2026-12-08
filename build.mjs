@@ -174,7 +174,7 @@ async function main() {
     for (const fid of Object.keys(r.plan || {})) {
       if (!planIds.has(fid)) warn(`${r.name}: зона на плані «${fid}», а такого плану немає в data/site.json → plans`);
     }
-    if (!Object.keys(r.plan || {}).length) warn(`${r.name}: немає зони на жодному плані`);
+    if (!Object.keys(r.plan || {}).length && !Object.keys(r.label || {}).length) warn(`${r.name}: немає ні зони, ні підпису на жодному плані`);
   }
 
   const content = {}, photos = {}, renders = {};

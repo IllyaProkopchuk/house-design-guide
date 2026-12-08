@@ -13,9 +13,12 @@
     return root + 'rooms/' + encodeURIComponent(room.slug) + '/index.html';
   }
 
-  // Поверхи, на яких кімната має зону: ["f1"], ["f1", "f2"] або [].
+  // Поверхи, на яких кімната є на плані: ["f1"], ["f1", "f2"] або [].
+  // Кімната без власної зони, але з підписом (кабінет тимчасово в дитячій), теж рахується.
   function roomFloors(room) {
-    return Object.keys(room.plan || {}).filter(function (k) { return (room.plan[k] || []).length; });
+    var ids = Object.keys(room.plan || {}).filter(function (k) { return (room.plan[k] || []).length; });
+    Object.keys(room.label || {}).forEach(function (k) { if (ids.indexOf(k) < 0) ids.push(k); });
+    return ids;
   }
 
   function planById(site, id) {
@@ -41,10 +44,17 @@
     out.push('<image href="' + esc(root + img.src) + '" x="0" y="0" width="' + W + '" height="' + H + '" preserveAspectRatio="xMidYMid meet"/>');
 
     var labels = [];
+    var markers = [];
     rooms.forEach(function (r) {
-      var polys = (r.plan || {})[fid];
-      if (!polys || !polys.length) return;
+      var polys = (r.plan || {})[fid] || [];
+      var lab = (r.label || {})[fid];
       var color = zoneColor(rooms, r);
+      if (!opts.compact && lab) labels.push({ r: r, c: color, x: lab[0], y: lab[1] });
+      // Кімната без власної зони: на міні-плані її місце позначаємо крапкою.
+      if (!polys.length) {
+        if (opts.compact && lab && current === r.slug) markers.push({ c: color, x: lab[0], y: lab[1] });
+        return;
+      }
       var cls = 'plan-room' + (current === r.slug ? ' is-current' : '') + (current && current !== r.slug ? ' is-dim' : '');
       out.push('<a class="' + cls + '" style="--zone:' + color + '" href="' + esc(roomHref(root, r)) + '" aria-label="' + esc(r.name) + '"' +
         (current === r.slug ? ' aria-current="page"' : '') + '>');
@@ -53,8 +63,9 @@
         out.push('<polygon points="' + poly.map(function (p) { return p.join(','); }).join(' ') + '"/>');
       });
       out.push('</a>');
-      var lab = (r.label || {})[fid];
-      if (!opts.compact && lab) labels.push({ r: r, c: color, x: lab[0], y: lab[1] });
+    });
+    markers.forEach(function (m) {
+      out.push('<circle class="plan-marker" cx="' + m.x + '" cy="' + m.y + '" r="' + Math.round(W / 45) + '" style="--zone:' + m.c + '"/>');
     });
 
     // Підписи окремим шаром поверх зон, щоб їх не перекривали сусідні полігони.

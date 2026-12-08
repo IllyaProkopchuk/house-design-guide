@@ -70,7 +70,7 @@
       return '<li><a class="room-card' + (cover ? ' has-cover' : '') + '" href="' + esc(G.roomHref('', r)) + '" style="--zone:' + G.zoneColor(d.rooms, r) + '">' +
         (cover ? '<img class="room-cover" loading="lazy" src="' + esc(cover) + '" alt="">' : '') +
         '<h3>' + esc(r.name) + '</h3>' +
-        '<dl>' + (fl ? '<dt>Де</dt><dd>' + esc(fl) + '</dd>' : '') +
+        '<dl>' + (fl ? '<dt>Де</dt><dd>' + esc(fl) + (r.note ? ', ' + esc(r.note) : '') + '</dd>' : '') +
         '<dt>Референси</dt><dd>' + (refs ? refs : 'поки немає') + '</dd></dl></a></li>';
     }).join('');
 

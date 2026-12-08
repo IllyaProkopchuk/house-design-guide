@@ -1,6 +1,6 @@
 // Згенеровано build.mjs — не редагуйте вручну. Джерело: data/*.json і rooms/*/
 window.GUIDE_DATA = {
- "generatedAt": "2026-12-08T21:04:44.209Z",
+ "generatedAt": "2026-12-08T21:06:01.297Z",
  "site": {
   "title": "Візуальний гід по дизайну будинку",
   "plans": [
@@ -355,8 +355,8 @@ window.GUIDE_DATA = {
    },
    "label": {
     "f2": [
-     460,
-     830
+     455,
+     860
     ]
    }
   },
@@ -365,7 +365,13 @@ window.GUIDE_DATA = {
    "slug": "kabinet",
    "name": "Кабінет Іллі",
    "plan": {},
-   "label": {}
+   "label": {
+    "f2": [
+     455,
+     720
+    ]
+   },
+   "note": "тимчасово в дитячій"
   },
   {
    "id": "bathroom",
