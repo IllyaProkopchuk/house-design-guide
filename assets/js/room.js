@@ -26,7 +26,7 @@
   }
   function section(n, id, title, body, extra) {
     return '<section class="room-section" id="' + id + '" aria-labelledby="' + id + '-h">' +
-      '<div class="section-head"><h2 id="' + id + '-h"><span class="section-num">' + n + '</span>' + esc(title) + '</h2>' + (extra || '') + '</div>' +
+      '<div class="section-head"><h2 id="' + id + '-h"><span class="section-num">' + (['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][n - 1] || n) + '.</span>' + esc(title) + '</h2>' + (extra || '') + '</div>' +
       body + '</section>';
   }
 

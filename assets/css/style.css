@@ -635,53 +635,207 @@ main.wrap { padding-top: 32px; padding-bottom: 80px; }
 .fav-star { color: var(--brass); }
 @media (max-width: 560px) { .fav-badge { top: 6px; left: 6px; font-size: .7rem; padding: 2px 8px; } }
 
-/* ---------- будинок: кольори з референсів (горіх, травертин, іржа, олива) ---------- */
+/* =========================================================
+   Будинок: модерн-класика. Слонова кістка, горіх, тонкі лінії,
+   класичний антиквенний шрифт у заголовках, арки на фото.
+   Кольори — з наших референсів.
+   ========================================================= */
 :root {
-  --bg: #f4eee6;
-  --surface: #fffcf7;
-  --surface-2: #ece3d6;
-  --line: #ddd0be;
+  --bg: #f6f1e9;
+  --surface: #fbf8f3;
+  --surface-2: #efe7db;
+  --ink: #231c17;
+  --muted: #74675c;
+  --line: #ddd2c3;
+  --line-soft: #e9e1d5;
   --terracotta: #a8552f;
   --burgundy: #6e2a2c;
   --walnut: #5b3f2d;
-  --walnut-deep: #3a2a20;
+  --walnut-deep: #33251c;
   --sage: #7c8461;
   --blue: #7f98ae;
-  --brass: #b08d57;
-  --terracotta-tint: #f3e0d5;
-  --sage-tint: #e5e8da;
-  --blue-tint: #e2e9f0;
-  --burgundy-tint: #efdedd;
-  --brass-tint: #f1e7d6;
+  --brass: #a8874f;
+  --terracotta-tint: #f2e2d8;
+  --sage-tint: #e7e9dd;
+  --blue-tint: #e4eaf0;
+  --burgundy-tint: #efe0df;
+  --brass-tint: #f0e7d8;
+  --like: #4f6b3c;
+  --dislike: #9a3b2b;
+  --radius: 2px;
+  --arch-img: 999px 999px 2px 2px;
+  --shadow: none;
+  --font-serif: "Cormorant Garamond", "Cormorant", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --track: .14em;
 }
-.site-header { background: var(--walnut); }
-.site-header .brand { color: #f6ece0; }
-.site-nav a { color: #e6d3c2; }
-.site-footer { background: var(--walnut-deep); }
-h1 { color: var(--walnut-deep); }
-h2 { color: var(--walnut); }
 
-/* перемикач поверхів */
-.floor-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: var(--surface-2); border-radius: 999px; }
+body { background: var(--bg); color: var(--ink); font-size: 15.5px; line-height: 1.65; }
+a { color: var(--walnut); }
+a:hover { color: var(--terracotta); }
+:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+/* заголовки: антиква, легка вага, без кольорових плашок */
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; color: var(--walnut-deep); letter-spacing: -.005em; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.2rem); line-height: 1.04; }
+h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.1; }
+h3 { font-size: 1.4rem; }
+
+/* маленькі підписи великими літерами з розрядкою */
+.eyebrow, .room-summary h2, .room-aside h2, .mini-plan-title, .zone-sub, .count, .room-card dl, .room-pager small, .styles i {
+  font-family: var(--font-sans); text-transform: uppercase; letter-spacing: var(--track); font-size: .72rem; font-weight: 600; font-style: normal;
+}
+
+/* шапка: світла, бренд по центру, тонка подвійна лінія */
+.site-header { background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 3px 0 -2px var(--line); }
+.site-header .wrap { min-height: 72px; }
+.site-header .brand { font-family: var(--font-serif); font-size: 1.35rem; font-weight: 500; color: var(--walnut-deep); letter-spacing: .02em; }
+.brand-mark { width: 18px; height: 24px; border: 1px solid var(--walnut); border-radius: 999px 999px 0 0; }
+.site-nav { gap: 2px; }
+.site-nav a { color: var(--muted); font-size: .74rem; text-transform: uppercase; letter-spacing: var(--track); font-weight: 600; border-radius: 0; padding: 8px 12px; background: none; }
+.site-nav a:hover { color: var(--walnut-deep); background: none; }
+.site-nav a[aria-current="page"] { color: var(--walnut-deep); background: none; box-shadow: inset 0 -1px 0 var(--walnut); }
+
+/* підвал */
+.site-footer { background: var(--walnut-deep); color: #e9dccd; }
+.footer-end { font-family: var(--font-serif); font-style: italic; font-size: 1.9rem; letter-spacing: .02em; }
+.site-footer .footer-end { min-height: 120px; }
+
+/* розділи: більше повітря, тонка лінія під заголовком */
+main.wrap { padding-top: 56px; padding-bottom: 110px; }
+.section { margin-top: 96px; }
+.section-head { padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 28px; align-items: flex-end; }
+.lead { font-size: 1.12rem; color: var(--muted); max-width: 60ch; margin-top: 18px; }
+#intro-title { max-width: 14ch; }
+
+/* кнопки й плашки: тонкий контур, без заливки */
+.btn { border-radius: 0; background: var(--walnut-deep); border: 1px solid var(--walnut-deep); color: #fff; text-transform: uppercase; letter-spacing: var(--track); font-size: .72rem; font-weight: 600; padding: 11px 20px; }
+.btn:hover { background: var(--walnut); border-color: var(--walnut); color: #fff; }
+.btn--ghost { background: transparent; color: var(--walnut-deep); }
+.btn--ghost:hover { background: var(--walnut-deep); color: #fff; }
+.facts li, .facts li:nth-child(n) { background: transparent; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: .9rem; padding: 5px 16px; }
+.chips li { background: transparent; border: 1px solid var(--line); color: var(--walnut); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+
+/* перемикач поверхів: текстові вкладки з тонким підкресленням */
+.floor-tabs { display: inline-flex; flex-wrap: wrap; gap: 22px; padding: 0; background: none; border-radius: 0; }
 .floor-tabs button {
-  font: inherit; font-size: .95rem; border: 0; border-radius: 999px; padding: 6px 16px; cursor: pointer;
-  background: transparent; color: var(--walnut);
+  font: 600 .74rem/1 var(--font-sans); text-transform: uppercase; letter-spacing: var(--track);
+  border: 0; border-radius: 0; padding: 8px 0; cursor: pointer; background: none; color: var(--muted);
+  box-shadow: inset 0 -1px 0 transparent; transition: color .15s ease, box-shadow .15s ease;
 }
-.floor-tabs button:hover { background: var(--terracotta-tint); }
-.floor-tabs button[aria-selected="true"] { background: var(--walnut); color: #fff; }
-.plan-svg .plan-label .t-name { font-family: var(--font-sans); font-weight: 600; }
+.floor-tabs button:hover { color: var(--walnut-deep); background: none; }
+.floor-tabs button[aria-selected="true"] { color: var(--walnut-deep); background: none; box-shadow: inset 0 -2px 0 var(--walnut); }
 
-/* міні-план на сторінці кімнати */
-.mini-plan-title { margin: 10px 0 4px; font-size: .85rem; color: var(--muted); }
+/* план */
+.plan-frame { background: var(--surface); border: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: clamp(12px, 2.5vw, 28px); }
+.plan-caption { font-size: .85rem; }
+.plan-svg .plan-room polygon, .plan-svg .plan-room[class*="status-"] polygon { fill-opacity: .16; stroke-width: 3; }
+.plan-svg .plan-room:hover polygon { fill-opacity: .34; }
+.plan-svg .plan-label rect, .plan-svg .plan-label[class*="status-"] rect { fill: var(--surface); stroke: var(--zone, var(--walnut)); stroke-width: 1.5; }
+.plan-svg .plan-label .t-name { font-family: var(--font-sans); font-weight: 600; fill: var(--walnut-deep); letter-spacing: .02em; }
 
-/* картки кімнат: смуга кольору зони з плану */
-.room-grid li:nth-child(n) .room-card[style*="--zone"] { border-top-color: var(--zone); }
+/* картки кімнат: фото-арка, назва антиквою по центру */
+.room-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 44px 28px; }
+.room-card, .room-grid li:nth-child(n) .room-card { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; text-align: center; align-items: center; }
+.room-card:hover { transform: none; }
+.room-card.has-cover > :not(.room-cover) { margin-left: 0; margin-right: 0; }
+.room-cover { aspect-ratio: 4 / 5; border-radius: var(--arch-img); transition: transform .5s ease, filter .3s ease; }
+.room-card.has-cover { overflow: visible; }
+.room-card:hover .room-cover { filter: brightness(1.04) saturate(1.05); }
+.room-card h3 { font-size: 1.7rem; margin-top: 16px; }
+.room-card h3::after { content: ""; display: block; width: 6px; height: 6px; margin: 10px auto 0; border-radius: 50%; background: var(--zone, var(--brass)); }
+.room-card dl { display: flex; justify-content: center; gap: 4px 8px; flex-wrap: wrap; color: var(--muted); margin: 6px 0 0; }
+.room-card dt { display: none; }
+.room-card dd { color: var(--muted); }
+.room-card dd + dt + dd::before { content: "·"; margin-right: 8px; }
 
-/* фото без коментаря */
-.cap-empty { color: var(--muted); font-style: italic; font-size: .85rem; }
+/* палітра: арки без рамок, тонкий підпис */
+.swatches { gap: 28px 18px; }
+.swatch-chip { border: 0; box-shadow: none; border-radius: 999px 999px 0 0; }
+.swatch b { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; margin-top: 10px; }
+.swatch code { font-size: .72rem; letter-spacing: .06em; }
 
-/* телефон: 4 однакові колонки палітри навіть з довгими назвами */
+/* формула смаку: класичні нумери, без карток */
+.formula { gap: 0 40px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.formula li { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 18px 0 20px 56px; }
+.formula li::before, .formula li:nth-child(n)::before {
+  content: counter(f, upper-roman); background: none; color: var(--brass); width: auto; height: auto; left: 0; top: 16px;
+  font-family: var(--font-serif); font-size: 1.5rem; font-weight: 500; font-style: italic; border-radius: 0;
+}
+.formula b { font-size: 1.3rem; font-weight: 600; }
+.styles { gap: 18px; }
+.styles li, .styles li:nth-child(n) { background: none; border: 1px solid var(--line); border-radius: 0; padding: 20px 22px; }
+.styles b { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; }
+.styles i { color: var(--brass); margin: 2px 0 8px; }
+
+/* сторінка кімнати: редакційна верстка без коробок */
+.crumbs a { color: var(--muted); font-size: .74rem; text-transform: uppercase; letter-spacing: var(--track); font-weight: 600; text-decoration: none; }
+.crumbs a:hover { color: var(--walnut-deep); }
+.room-head h1 { margin-bottom: 0; }
+.room-summary { background: none; border: 0; border-left: 1px solid var(--brass); border-radius: 0; padding: 4px 0 4px 26px; margin-top: 26px; }
+.room-summary h2 { color: var(--brass); }
+.room-summary ul { list-style: none; padding: 0; font-family: var(--font-serif); font-size: 1.45rem; line-height: 1.35; gap: 8px; color: var(--walnut-deep); }
+#app .room-section { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: 34px 0 10px; margin: 0 0 30px; }
+.room-section h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); }
+.section-num { font-family: var(--font-serif); font-style: italic; font-weight: 500; color: var(--brass); margin-right: .45em; }
+.brief > div, .brief-like, .brief-dislike { background: none; border-radius: 0; border-left: 2px solid; padding: 4px 0 4px 20px; }
+.brief-like { border-left-color: var(--sage); }
+.brief-dislike { border-left-color: var(--terracotta); }
+.brief h3 { font-family: var(--font-sans); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--track); font-weight: 600; }
+.zone-title { font-size: 1.75rem; color: var(--walnut-deep); }
+.zone-block + .zone-block { border-top: 1px solid var(--line); }
+.kv dt { font-family: var(--font-sans); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--track); color: var(--muted); padding-top: 15px; }
+.count { background: none; border: 1px solid var(--line); color: var(--muted); font-size: .66rem; padding: 1px 8px; }
+
+/* бокова панель і гортання */
+.room-aside .card { background: var(--surface); border: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: 18px; }
+.room-aside h2 { color: var(--muted); }
+.room-nav a { border-radius: 0; padding: 7px 10px; }
+.room-nav a[aria-current="page"] { background: none; color: var(--walnut-deep); box-shadow: inset 2px 0 0 var(--walnut); font-weight: 600; }
+.mini-plan-title { margin: 14px 0 6px; color: var(--muted); }
+.room-pager a { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 18px 0; }
+.room-pager a:hover { background: none; border-color: var(--walnut); }
+.room-pager b { font-size: 1.6rem; font-weight: 500; color: var(--walnut-deep); }
+
+/* галерея: тонка кольорова лінія замість товстої смуги */
+.gallery { gap: 22px; }
+.ref { background: var(--surface); border: 0; border-radius: var(--radius); }
+.ref--like, .ref--dislike, .ref--mixed { border-top-width: 2px; }
+.ref--mixed::before { top: -2px; height: 2px; }
+.ref-open img { border-radius: 0; }
+.ref figcaption { padding: 12px 14px 14px; font-size: .86rem; }
+.cap-line { border-radius: 0; background: none; padding: 0; }
+.cap-like { color: var(--like); }
+.cap-dislike { color: var(--dislike); }
+.cap-icon { font-family: var(--font-serif); font-size: 1.1rem; line-height: 1; }
+.cap-empty { color: var(--muted); font-family: var(--font-serif); font-style: italic; font-size: 1rem; }
+.gallery-group h3 { font-size: 1.35rem; }
+.fav-badge { border-radius: 0; background: var(--walnut-deep); text-transform: uppercase; letter-spacing: .1em; font-size: .64rem; }
+.ref--fav { box-shadow: 0 0 0 1px var(--brass); }
+.lightbox img { border-radius: 0; }
+
+/* анкета */
+.about-section h2, .about-section:nth-of-type(n) h2 { border: 0; padding: 0; }
+.about-card { border-radius: 0; background: var(--surface); }
+.about-card h3 { color: var(--walnut-deep); }
+.about-toc a, .about-toc a:hover { border-radius: 999px; background: none; border: 1px solid var(--line); }
+
+/* кіт і лоадер */
+.lead-cat { box-shadow: 0 0 0 1px var(--brass); }
+.lead-cat-big { border-radius: 999px 999px 4px 4px; }
+.loader-arch { border-width: 1px; border-color: var(--walnut); }
+.loader-text { font-style: italic; font-size: 1.5rem; color: var(--walnut-deep); }
+
+/* телефон */
 @media (max-width: 560px) {
-  .swatches { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .swatch b { overflow-wrap: anywhere; hyphens: auto; }
+  .section { margin-top: 72px; }
+  .section-head { align-items: flex-start; flex-direction: column; }
+  .site-header .wrap { justify-content: center; padding-top: 8px; padding-bottom: 4px; }
+  .room-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 14px; }
+  .room-card h3 { font-size: 1.3rem; margin-top: 10px; }
+  .room-card dl { font-size: .6rem; }
+  .swatches { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 10px; }
+  .swatch b { font-size: .9rem; overflow-wrap: anywhere; hyphens: auto; }
+  .room-summary ul { font-size: 1.25rem; }
+  .ref { border-top-width: 2px; }
 }
