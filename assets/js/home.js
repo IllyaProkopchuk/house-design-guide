@@ -33,6 +33,7 @@
       b.tabIndex = on ? 0 : -1;
     });
     $('plan').innerHTML = G.planSVG(d.rooms, { root: '', plan: p });
+    if (window.PlanCat) window.PlanCat.attach($('plan').querySelector('svg'), d.rooms, p);
     $('plan-caption').textContent = (p.caption ? p.caption + '. ' : '') +
       (d.rooms.some(function (r) { return (r.plan || {})[p.id]; }) ? 'Натисніть на кімнату, щоб відкрити її сторінку.' : '');
   }

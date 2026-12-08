@@ -862,3 +862,56 @@ main.wrap { padding-top: 56px; padding-bottom: 110px; }
   .room-summary ul { font-size: 1.25rem; }
   .ref { border-top-width: 2px; }
 }
+
+/* пасхалка: рудий мейнкун на плані головної */
+.plan-frame { position: relative; }
+.plan-svg .plan-cat { cursor: pointer; outline: none; }
+.plan-svg .plan-cat * { pointer-events: none; }
+.plan-svg .plan-cat .cat-hit { fill: transparent; pointer-events: all; }
+.plan-svg .plan-cat:focus-visible .cat-hit { stroke: var(--brass); stroke-width: 4; stroke-dasharray: 8 6; }
+.plan-svg .cat-shadow { fill: #2b221c; fill-opacity: .16; }
+.plan-svg .cat-fur { fill: #d9772f; stroke: #6e3416; stroke-width: 1.6; stroke-linejoin: round; }
+.plan-svg .cat-far { fill: #b65a24; stroke: #6e3416; stroke-width: 1.6; }
+.plan-svg .cat-white { fill: #fbf4e8; stroke: #6e3416; stroke-width: 1.2; stroke-linejoin: round; }
+.plan-svg .cat-stripe { fill: none; stroke: #9a411b; stroke-width: 3.2; stroke-linecap: round; }
+.plan-svg .cat-stripe.is-thin { stroke-width: 1.8; }
+.plan-svg .cat-ear-in { fill: #eba37c; }
+.plan-svg .cat-tuft { fill: none; stroke: #6e3416; stroke-width: 1.5; stroke-linecap: round; }
+.plan-svg .cat-whisk { fill: none; stroke: #6e3416; stroke-width: .8; stroke-linecap: round; opacity: .55; }
+.plan-svg .cat-eye { fill: #2b221c; transform-box: fill-box; transform-origin: 50% 50%; animation: cat-blink 4.2s infinite; }
+.plan-svg .cat-nose { fill: #8a3f2c; }
+.plan-svg .plan-cat .cat-sit, .plan-svg .plan-cat.is-sitting .cat-run { display: none; }
+.plan-svg .plan-cat.is-sitting .cat-sit { display: inline; }
+.plan-svg .cat-leg, .plan-svg .cat-tail { transform-box: fill-box; transform-origin: 50% 0; }
+.plan-svg .cat-tail { transform-origin: 100% 100%; }
+.plan-svg .plan-cat:not(.is-sitting) .leg-a { animation: cat-leg .34s ease-in-out infinite alternate; }
+.plan-svg .plan-cat:not(.is-sitting) .leg-b { animation: cat-leg .34s ease-in-out infinite alternate-reverse; }
+.plan-svg .plan-cat:not(.is-sitting) .cat-torso { animation: cat-bob .17s ease-in-out infinite alternate; }
+.plan-svg .plan-cat:not(.is-sitting) .cat-run .cat-tail { animation: cat-tail-run .34s ease-in-out infinite alternate; }
+.plan-svg .cat-sit .cat-tail { animation: cat-swish 2.8s ease-in-out infinite; }
+.plan-svg .plan-cat.is-hop .cat-hop { animation: cat-hop .5s cubic-bezier(.3, .7, .4, 1); }
+.plan-svg .plan-cat.is-arriving .cat-hop { animation: cat-arrive .7s ease-out; }
+@keyframes cat-leg { from { transform: rotate(-26deg); } to { transform: rotate(26deg); } }
+@keyframes cat-bob { from { transform: translateY(0); } to { transform: translateY(-2.5px); } }
+@keyframes cat-tail-run { from { transform: rotate(-6deg); } to { transform: rotate(5deg); } }
+@keyframes cat-swish { 0%, 100% { transform: rotate(0); } 40% { transform: rotate(-9deg); } 60% { transform: rotate(4deg); } }
+@keyframes cat-blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+@keyframes cat-hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-26px); } 70% { transform: translateY(0); } 85% { transform: translateY(-5px); } }
+@keyframes cat-arrive { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+.cat-bubble {
+  position: absolute; left: 0; top: 0; z-index: 3; max-width: min(270px, calc(100% - 16px)); padding: 10px 15px 12px;
+  background: var(--surface); border: 1px solid var(--brass); border-radius: var(--radius); color: var(--ink);
+  font: 500 .9rem/1.45 var(--font-sans); box-shadow: 0 8px 24px rgba(51, 37, 28, .14);
+  pointer-events: none; opacity: 0; visibility: hidden; transform: translateY(4px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s;
+}
+.cat-bubble.is-on { opacity: 1; visibility: visible; transform: none; }
+.cat-bubble b { display: block; font: italic 500 1.35rem/1.05 var(--font-serif); color: var(--terracotta); margin-bottom: 3px; }
+.cat-bubble::after {
+  content: ""; position: absolute; left: var(--tail, 50%); top: 100%; width: 11px; height: 11px;
+  background: var(--surface); border: solid var(--brass); border-width: 0 1px 1px 0; transform: translate(-50%, -5px) rotate(45deg);
+}
+.cat-bubble.is-below::after { top: auto; bottom: 100%; transform: translate(-50%, 5px) rotate(225deg); }
+@media (prefers-reduced-motion: reduce) { .plan-svg .plan-cat *, .plan-svg .plan-cat.is-hop .cat-hop, .plan-svg .plan-cat.is-arriving .cat-hop { animation: none !important; } }
+@media print { .plan-svg .plan-cat, .cat-bubble { display: none; } }
