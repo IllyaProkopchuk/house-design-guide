@@ -830,6 +830,25 @@ main.wrap { padding-top: 56px; padding-bottom: 110px; }
 .room-note { margin: 10px 0 0; color: var(--brass); font-family: var(--font-sans); text-transform: uppercase; letter-spacing: var(--track); font-size: .72rem; font-weight: 600; }
 .plan-svg .plan-marker { fill: var(--zone); fill-opacity: .85; stroke: #fff; stroke-width: 4; }
 
+/* закриті локації на плані: кімнати, які не робимо */
+.plan-svg .plan-locked { cursor: not-allowed; }
+.plan-svg .fog-base { fill: #2b221c; fill-opacity: .62; }
+.plan-svg .fog-stripe { fill: #2b221c; fill-opacity: .28; }
+.plan-svg .lock { transform-box: fill-box; transform-origin: 50% 0; animation: lock-wiggle 3.2s ease-in-out infinite; }
+.plan-svg .plan-locked:hover .lock { animation-duration: .5s; }
+.plan-svg .lock-shackle { fill: none; stroke: #e9d9b8; stroke-linecap: round; }
+.plan-svg .lock-body { fill: var(--brass); stroke: #e9d9b8; stroke-width: 2; }
+.plan-svg .lock-hole { fill: #2b221c; }
+.plan-svg .lock-text { fill: #f3e7d3; font-family: var(--font-sans); font-weight: 700; letter-spacing: .14em; }
+@keyframes lock-wiggle {
+  0%, 82%, 100% { transform: rotate(0); }
+  86% { transform: rotate(-9deg); }
+  90% { transform: rotate(8deg); }
+  94% { transform: rotate(-5deg); }
+  97% { transform: rotate(3deg); }
+}
+@media (prefers-reduced-motion: reduce) { .plan-svg .lock { animation: none; } }
+
 /* телефон */
 @media (max-width: 560px) {
   .section { margin-top: 72px; }

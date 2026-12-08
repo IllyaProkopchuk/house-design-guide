@@ -64,6 +64,27 @@
       });
       out.push('</a>');
     });
+    // Кімнати, які не робимо: «закрита локація», як у грі — туман, штрихування і замок.
+    var locked = img.locked || [];
+    if (locked.length) {
+      var pid = 'fog-' + fid + (opts.compact ? '-mini' : '');
+      out.push('<defs><pattern id="' + pid + '" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
+        '<rect width="22" height="22" class="fog-base"/><rect width="8" height="22" class="fog-stripe"/></pattern></defs>');
+      var s = Math.round(W / 26);
+      locked.forEach(function (l) {
+        out.push('<g class="plan-locked"><title>' + esc(l.title || 'Ще не відкрито') + '</title>' +
+          '<polygon points="' + l.poly.map(function (p) { return p.join(','); }).join(' ') + '" fill="url(#' + pid + ')"/>');
+        if (!opts.compact && l.at) {
+          var x = l.at[0], y = l.at[1] - s * 0.35;
+          out.push('<g class="lock"><path d="M' + (x - s * 0.28) + ' ' + (y - s * 0.05) + 'V' + (y - s * 0.32) +
+            'A' + (s * 0.28) + ' ' + (s * 0.28) + ' 0 0 1 ' + (x + s * 0.28) + ' ' + (y - s * 0.32) + 'V' + (y - s * 0.05) + '" class="lock-shackle" stroke-width="' + (s * 0.12) + '"/>' +
+            '<rect x="' + (x - s * 0.45) + '" y="' + (y - s * 0.08) + '" width="' + (s * 0.9) + '" height="' + (s * 0.7) + '" rx="' + (s * 0.12) + '" class="lock-body"/>' +
+            '<circle cx="' + x + '" cy="' + (y + s * 0.22) + '" r="' + (s * 0.09) + '" class="lock-hole"/></g>' +
+            '<text x="' + x + '" y="' + (l.at[1] + s * 0.75) + '" text-anchor="middle" font-size="' + Math.round(s * 0.36) + '" class="lock-text">ЩЕ НЕ ВІДКРИТО</text>');
+        }
+        out.push('</g>');
+      });
+    }
     markers.forEach(function (m) {
       out.push('<circle class="plan-marker" cx="' + m.x + '" cy="' + m.y + '" r="' + Math.round(W / 45) + '" style="--zone:' + m.c + '"/>');
     });
