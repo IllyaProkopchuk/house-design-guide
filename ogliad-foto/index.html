@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перегляд фото · Візуальний гід будинку</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="review">
+  <a class="skip" href="#main">Перейти до змісту</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>Будинок · візуальний гід</a>
+      <nav class="site-nav" aria-label="Розділи"><a href="../index.html">План і кімнати</a><a href="index.html" aria-current="page">Перегляд фото</a><a href="../pro-nas/index.html">Анкета про нас</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="section">
+      <h1>Перегляд фото</h1>
+      <p class="lead">Усі фото по кімнатах, з номером. Біля кожного: лишити чи прибрати, і що подобається, а що ні. Усе зберігається само в цьому браузері. Коли закінчиш, натисни «Скопіювати результат» і встав мені в чат.</p>
+    </section>
+
+    <div class="rv-bar" id="rv-bar">
+      <p class="rv-progress" id="rv-progress" aria-live="polite"></p>
+      <div class="rv-filters" role="group" aria-label="Показати">
+        <button type="button" data-filter="all" aria-pressed="true">Всі</button>
+        <button type="button" data-filter="todo" aria-pressed="false">Без рішення</button>
+        <button type="button" data-filter="keep" aria-pressed="false">Лишаю</button>
+        <button type="button" data-filter="drop" aria-pressed="false">Прибрати</button>
+      </div>
+      <div class="rv-actions">
+        <button type="button" class="btn" id="rv-copy">Скопіювати результат</button>
+        <button type="button" class="btn btn--ghost" id="rv-download">Зберегти файлом</button>
+      </div>
+    </div>
+
+    <nav class="rv-rooms" id="rv-rooms" aria-label="Кімнати"></nav>
+    <div id="app"><p class="empty">Завантаження…</p></div>
+
+    <section class="section rv-export" id="rv-export" hidden>
+      <h2>Результат</h2>
+      <p class="muted small">Браузер не дав скопіювати автоматично. Виділи текст нижче і скопіюй вручну.</p>
+      <textarea id="rv-export-text" rows="12" readonly></textarea>
+    </section>
+
+    <p class="rv-reset"><button type="button" class="btn btn--ghost" id="rv-reset">Стерти всі мої позначки</button></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-end">Всьо.</div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Перегляд зображення">
+    <button class="lightbox-close" type="button" aria-label="Закрити">×</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+  </dialog>
+
+  <script src="../data/bundle.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/review.js"></script>
+</body>
+</html>

@@ -915,3 +915,38 @@ main.wrap { padding-top: 56px; padding-bottom: 110px; }
 .cat-bubble.is-below::after { top: auto; bottom: 100%; transform: translate(-50%, 5px) rotate(225deg); }
 @media (prefers-reduced-motion: reduce) { .plan-svg .plan-cat *, .plan-svg .plan-cat.is-hop .cat-hop, .plan-svg .plan-cat.is-arriving .cat-hop { animation: none !important; } }
 @media print { .plan-svg .plan-cat, .cat-bubble { display: none; } }
+
+/* ---------- Перегляд фото ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.rv-bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 12px 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+.rv-progress { margin: 0; flex: 1 1 220px; }
+.rv-filters, .rv-keep { display: flex; gap: 6px; flex-wrap: wrap; }
+.rv-filters button, .rv-keep button { font: inherit; font-size: .9rem; padding: 8px 14px; min-height: 40px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; border-radius: 999px; }
+.rv-filters button[aria-pressed="true"] { background: var(--walnut-deep); border-color: var(--walnut-deep); color: #fff; }
+.rv-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.rv-rooms { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 18px 0 8px; font-size: .95rem; }
+.rv-rooms span { color: var(--muted); }
+.rv-room { margin-top: 36px; scroll-margin-top: 120px; }
+.rv-room h2 .count { font-family: var(--font-sans); font-size: .9rem; color: var(--muted); font-weight: 500; }
+.rv-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.rv-card { background: var(--surface); border: 2px solid var(--line); display: flex; flex-direction: column; scroll-margin-top: 120px; }
+.rv-card[data-keep="keep"] { border-color: var(--like); }
+.rv-card[data-keep="drop"] { border-color: var(--dislike); }
+.rv-card[data-keep="drop"] .rv-img img { opacity: .45; filter: grayscale(.6); }
+.rv-img { position: relative; display: block; padding: 0; border: 0; background: var(--surface-2); cursor: zoom-in; aspect-ratio: 3 / 4; }
+.rv-img img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.rv-num { position: absolute; top: 8px; left: 8px; background: var(--walnut-deep); color: #fff; font-weight: 600; font-size: .95rem; padding: 3px 10px; }
+.rv-body { padding: 12px; display: grid; gap: 8px; }
+.rv-zone { margin: 0; font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.rv-caption { margin: 0; font-size: .9rem; color: var(--muted); font-style: italic; }
+.rv-keep button { flex: 1; }
+.rv-keep button[data-keep="keep"][aria-pressed="true"] { background: var(--like); border-color: var(--like); color: #fff; }
+.rv-keep button[data-keep="drop"][aria-pressed="true"] { background: var(--dislike); border-color: var(--dislike); color: #fff; }
+.rv-note textarea, .rv-export textarea { width: 100%; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); background: #fff; color: var(--ink); resize: vertical; }
+.rv-export { margin-top: 40px; }
+.rv-reset { margin-top: 40px; }
+@media (max-width: 560px) {
+  .rv-grid { grid-template-columns: 1fr; }
+  .rv-bar { gap: 8px; position: static; }
+  .rv-actions .btn { flex: 1; text-align: center; }
+}
