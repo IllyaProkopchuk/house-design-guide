@@ -1,6 +1,6 @@
 // Згенеровано build.mjs — не редагуйте вручну. Джерело: data/*.json і rooms/*/
 window.GUIDE_DATA = {
- "generatedAt": "2026-12-09T19:08:54.462Z",
+ "generatedAt": "2026-12-09T19:27:58.643Z",
  "site": {
   "title": "Візуальний гід по дизайну будинку",
   "plans": [
