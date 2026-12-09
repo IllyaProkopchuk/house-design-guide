@@ -1,6 +1,6 @@
 // Згенеровано build.mjs — не редагуйте вручну. Джерело: data/*.json і rooms/*/
 window.GUIDE_DATA = {
- "generatedAt": "2026-12-09T16:09:24.739Z",
+ "generatedAt": "2026-12-09T19:08:54.462Z",
  "site": {
   "title": "Візуальний гід по дизайну будинку",
   "plans": [
@@ -641,6 +641,12 @@ window.GUIDE_DATA = {
      "Мʼяка лавка з валиками, пуф (олива, гірчиця), пуфи стосом",
      "Дрібна чорно-біла мозаїка на підлозі біля входу",
      "Один яскравий акцент: іржава стіна, оливковий пуф"
+    ],
+    "dislikes": [
+     "Усе в одному тоні, без акцентів",
+     "Забагато білого",
+     "Простенькі люстри",
+     "Шнурочки на ручках дверей"
     ]
    },
    "palette": [
@@ -690,7 +696,43 @@ window.GUIDE_DATA = {
     "Вертикальні світлові смуги в панелях",
     "Бра-трубки, кулі-підвіси",
     "Трекові світильники"
-   ]
+   ],
+   "photoOverrides": {
+    "002.jpg": {
+     "like": "гарні кольори, класна плитка, місце, щоб сісти",
+     "dislike": "шнурочки на ручках дверей, мушля в дзеркалі"
+    },
+    "004.jpg": {
+     "like": "гарно",
+     "note": "Такого акцентного входу в нас не вийде: треба підібрати гарний килимок."
+    },
+    "005.jpg": {
+     "like": "колір дерева, велике дзеркало, цікавий столик, лампа й люстра"
+    },
+    "006.jpg": {
+     "like": "лавочка і картина"
+    },
+    "007.jpg": {
+     "like": "двері, підсвітка, люстри",
+     "dislike": "усе в одному тоні, хочеться трохи акцентів"
+    },
+    "008.jpg": {
+     "like": "гарно все",
+     "favorite": true
+    },
+    "009.jpg": {
+     "like": "кольори",
+     "dislike": "простенька люстра"
+    },
+    "010.jpg": {
+     "like": "кольори",
+     "dislike": "без акцентів, забагато білого"
+    },
+    "011.jpg": {
+     "like": "подобається все",
+     "favorite": true
+    }
+   }
   },
   "zal": {
    "summary": [
@@ -727,7 +769,14 @@ window.GUIDE_DATA = {
        "Смугастий чорно-білий або зебра-килим під диваном",
        "Акцентне крісло: смугасте бордо-кремове, букле, з графічним візерунком",
        "Невеликі столики: бордовий лакований, горіховий круглий",
-       "Скляна перегородка в чорній рамі між вітальнею і кухнею"
+       "Скляна перегородка в чорній рамі між вітальнею і кухнею",
+       "Акценти, які легко замінити"
+      ],
+      "dislikes": [
+       "Занадто однотонно",
+       "Забагато білого",
+       "Дрібна плитка",
+       "Мармуровий журнальний столик"
       ]
      },
      {
@@ -740,6 +789,12 @@ window.GUIDE_DATA = {
        "Обідній стіл з дерева, круглий або довгий, округлі букле-стільці",
        "Над столом лампи-куполи, над островом лінійний світильник",
        "Техніка вбудована в колони"
+      ],
+      "dislikes": [
+       "Надто темне дерево",
+       "Дрібна плитка на фартусі",
+       "Хакі",
+       "Усе в одному тоні, занадто ідеально: хочеться більше життя"
       ]
      }
     ]
@@ -813,9 +868,6 @@ window.GUIDE_DATA = {
     ]
    },
    "photoOverrides": {
-    "kukhnia/004.jpg": {
-     "with": "kukhnia/003.jpg"
-    },
     "kukhnia/013.jpg": {
      "with": "kukhnia/012.jpg"
     },
@@ -827,6 +879,71 @@ window.GUIDE_DATA = {
     },
     "vitalnia/010.jpg": {
      "with": "vitalnia/009.jpg"
+    },
+    "kukhnia/004.jpg": {
+     "like": "острів, люстра, поєднання кольорів",
+     "dislike": "надто темне дерево, некрасива колона"
+    },
+    "kukhnia/006.jpg": {
+     "like": "подобається все",
+     "dislike": "мало кольору"
+    },
+    "kukhnia/007.jpg": {
+     "like": "верх кухні",
+     "dislike": "колір дерева, дрібна плитка на фартусі, хакі"
+    },
+    "kukhnia/008.jpg": {
+     "like": "гарно"
+    },
+    "kukhnia/012.jpg": {
+     "like": "дуже гарно",
+     "favorite": true
+    },
+    "kukhnia/014.jpg": {
+     "like": "лампа, крісло",
+     "dislike": "усе в одному тоні"
+    },
+    "kukhnia/018.jpg": {
+     "like": "лампа, крісло, колір дерева",
+     "dislike": "усе в одному тоні"
+    },
+    "kukhnia/020.jpg": {
+     "like": "гарно",
+     "dislike": "занадто ідеально, хочеться більше життя"
+    },
+    "kukhnia/024.jpg": {
+     "like": "дуже подобається",
+     "favorite": true
+    },
+    "vitalnia/001.jpg": {
+     "like": "столик, наповнення, акценти, які легко змінити",
+     "dislike": "занадто однотонно"
+    },
+    "vitalnia/005.jpg": {
+     "like": "подобається все",
+     "dislike": "щось дивне на стелі"
+    },
+    "vitalnia/009.jpg": {
+     "like": "акценти, які легко замінити, цікаві меблі кухні",
+     "dislike": "мармуровий столик"
+    },
+    "vitalnia/011.jpg": {
+     "like": "гарно",
+     "dislike": "забагато білого, дрібна плитка"
+    },
+    "vitalnia/015.jpg": {
+     "like": "гарно",
+     "dislike": "однотонно, саме ця картина"
+    },
+    "vitalnia/016.jpg": {
+     "like": "гарно",
+     "dislike": "хочеться акцентів"
+    },
+    "vitalnia/021.jpg": {
+     "like": "крісло, килим"
+    },
+    "vitalnia/026.jpg": {
+     "like": "красиво"
     }
    }
   },
@@ -851,7 +968,13 @@ window.GUIDE_DATA = {
      "Деревʼяні балки на стелі",
      "Стіл біля вікна: підвісна стільниця, горіхові полиці з підсвіткою",
      "Хвилясте дзеркало, графіка й постери на стінах",
-     "Темна оливкова стіна як варіант"
+     "Темна оливкова стіна як варіант",
+     "Незвичні рішення: гостьовій це пасує"
+    ],
+    "dislikes": [
+     "Жовта стіна",
+     "Забагато акцентів одразу",
+     "Надто просто"
     ]
    },
    "palette": [
@@ -888,7 +1011,7 @@ window.GUIDE_DATA = {
    ],
    "materials": {
     "floor": "Дерево, теплий дуб; під ліжком великий килим.",
-    "walls": "Теплий беж або молочний; варіанти — дерев'яна панель за ліжком, темна олива, теплий жовтуватий."
+    "walls": "Теплий беж або молочний; варіанти — дерев'яна панель за ліжком, темна олива."
    },
    "furniture": [
     "Ліжко з мʼякою основою",
@@ -902,9 +1025,6 @@ window.GUIDE_DATA = {
     "Підсвітка полиць над столом"
    ],
    "photoOverrides": {
-    "005.jpg": {
-     "with": "003.jpg"
-    },
     "006.jpg": {
      "with": "003.jpg"
     },
@@ -914,8 +1034,47 @@ window.GUIDE_DATA = {
     "013.jpg": {
      "with": "012.jpg"
     },
+    "002.jpg": {
+     "like": "стіл, дзеркало, лампа"
+    },
+    "003.jpg": {
+     "like": "затишно, класна рослина"
+    },
+    "007.jpg": {
+     "like": "незвично, якраз для гостьової; картина, лампа, ліжко, кольори",
+     "dislike": "стіна, стеля"
+    },
+    "009.jpg": {
+     "like": "гарна гостьова спальня"
+    },
+    "011.jpg": {
+     "like": "задня стінка"
+    },
+    "012.jpg": {
+     "like": "усе класно, навіть хакі тут гарно",
+     "dislike": "задивна лампа"
+    },
+    "014.jpg": {
+     "like": "гарно",
+     "dislike": "трохи забагато акцентів"
+    },
+    "015.jpg": {
+     "like": "затишно",
+     "dislike": "надто просто"
+    },
+    "016.jpg": {
+     "like": "гарно"
+    },
+    "019.jpg": {
+     "like": "класне"
+    },
+    "020.jpg": {
+     "like": "дуже класно",
+     "dislike": "сюди б цікавішу картину"
+    },
     "022.jpg": {
-     "with": "021.jpg"
+     "like": "гарно",
+     "dislike": "жовта стіна і лампа"
     }
    }
   },
@@ -925,7 +1084,7 @@ window.GUIDE_DATA = {
     "Підвісний унітаз, умивальник на тумбі з горіху",
     "Овальне чи арочне дзеркало з підсвіткою, бра"
    ],
-   "cover": "001.jpg",
+   "cover": "006.jpg",
    "style": {
     "directions": [
      "Warm minimalism",
@@ -1033,9 +1192,9 @@ window.GUIDE_DATA = {
     "Обʼємне мʼяке ліжко в бежевих тонах на тлі горіхової панелі",
     "Туалетний столик з арочним дзеркалом ❤️",
     "Робоче місце Христі: компактний горіховий стіл, крісло букле, лампа",
-    "Гардероб з горіху з підсвіткою, скляні двері"
+    "Гардероб з горіху з підсвіткою"
    ],
-   "cover": "spalnia/013.jpg",
+   "cover": "spalnia/010.jpg",
    "zones": [
     {
      "id": "spalnia",
@@ -1062,13 +1221,18 @@ window.GUIDE_DATA = {
       "title": "Спальня",
       "likes": [
        "Ліжко з обʼємною мʼякою основою: «подушки» по низу, заокруглене узголівʼя",
-       "Низьке дерев'яне ліжко-подіум як інший варіант",
        "Смугасте узголівʼя на всю ширину стіни",
        "Горіхова панель за ліжком або на всю стіну",
        "Туалетний столик з арочним дзеркалом",
        "Підвісні лампи-кулі над тумбами, бра, трекове світло",
        "Льон і мʼякі пледи, килим під ліжком",
        "Стіна зі склоблоків у кількох референсах"
+      ],
+      "dislikes": [
+       "Низьке ліжко",
+       "Дивні люстри",
+       "Сіра стіна (не подобається Христі)",
+       "Монотонно, хочеться акценту"
       ]
      },
      {
@@ -1084,8 +1248,10 @@ window.GUIDE_DATA = {
       "title": "Гардероб",
       "likes": [
        "Гардероб з горіху, підсвітка кожної полиці",
-       "Скляні двері в чорній рамі, рифлене скло",
        "Шухляди внизу, штанги на два рівні"
+      ],
+      "dislikes": [
+       "Скляні двері в гардероб"
       ]
      }
     ]
@@ -1134,8 +1300,7 @@ window.GUIDE_DATA = {
     ],
     "Гардероб": [
      "Шафи й стелажі з горіху",
-     "Шухляди",
-     "Скляні двері"
+     "Шухляди"
     ]
    },
    "lighting": {
@@ -1155,7 +1320,7 @@ window.GUIDE_DATA = {
    },
    "photoOverrides": {
     "spalnia/Дзеркало в спальні ❤️.jpg": {
-     "like": "дзеркало в спальні ❤️",
+     "like": "дзеркало в спальні ❤️ і лампа",
      "favorite": true
     },
     "spalnia/004.jpg": {
@@ -1164,23 +1329,77 @@ window.GUIDE_DATA = {
     "spalnia/011.jpg": {
      "with": "spalnia/010.jpg"
     },
-    "spalnia/014.jpg": {
-     "with": "spalnia/013.jpg"
-    },
-    "spalnia/015.jpg": {
-     "with": "spalnia/013.jpg"
-    },
-    "spalnia/017.jpg": {
-     "with": "spalnia/002.jpg"
-    },
     "spalnia/018.jpg": {
      "with": "spalnia/002.jpg"
     },
     "spalnia/019.jpg": {
      "with": "spalnia/002.jpg"
     },
-    "garderob/005.jpg": {
-     "with": "garderob/003.jpg"
+    "garderob/001.jpg": {
+     "like": "кольори"
+    },
+    "garderob/002.jpg": {
+     "like": "кольори"
+    },
+    "garderob/003.jpg": {
+     "like": "кольори"
+    },
+    "garderob/004.jpg": {
+     "like": "кольори"
+    },
+    "robche-mistse/001.jpg": {
+     "like": "класне крісло"
+    },
+    "robche-mistse/002.jpg": {
+     "like": "крісло, стіл, лампа"
+    },
+    "robche-mistse/003.jpg": {
+     "like": "затишно"
+    },
+    "robche-mistse/005.jpg": {
+     "like": "крісло"
+    },
+    "robche-mistse/006.jpg": {
+     "like": "крісло"
+    },
+    "spalnia/002.jpg": {
+     "like": "гарно",
+     "dislike": "скляні двері в гардероб, монотонно"
+    },
+    "spalnia/003.jpg": {
+     "like": "гарно",
+     "dislike": "дивні люстри"
+    },
+    "spalnia/006.jpg": {
+     "dislike": "не подобається"
+    },
+    "spalnia/008.jpg": {
+     "like": "гарно"
+    },
+    "spalnia/009.jpg": {
+     "like": "гарно",
+     "dislike": "низьке ліжко"
+    },
+    "spalnia/010.jpg": {
+     "like": "гарно все",
+     "dislike": "сіра стіна (не подобається Христі)"
+    },
+    "spalnia/014.jpg": {
+     "like": "звичайно, але класно",
+     "dislike": "хочеться акценту"
+    },
+    "spalnia/015.jpg": {
+     "with": "spalnia/014.jpg"
+    },
+    "spalnia/016.jpg": {
+     "like": "гарно",
+     "dislike": "низьке ліжко"
+    },
+    "spalnia/020.jpg": {
+     "like": "гарно"
+    },
+    "spalnia/021.jpg": {
+     "like": "гарно"
     }
    }
   },
@@ -1205,7 +1424,11 @@ window.GUIDE_DATA = {
      "Візерунковий або хвилястий килим",
      "Робочий стіл біля вікна, стелаж для книжок",
      "Акценти: блакитна стіна чи диван, рожевий, червоні подушки й столик",
-     "Молдинги і темніша стеля в кількох референсах"
+     "Молдинги і темніша стеля в кількох референсах",
+     "Універсально: підійде дитині будь-якої статі"
+    ],
+    "dislikes": [
+     "Оливковий колір"
     ]
    },
    "palette": [
@@ -1233,11 +1456,6 @@ window.GUIDE_DATA = {
      "name": "Червоний",
      "hex": "#B23A2E",
      "note": "дрібні акценти"
-    },
-    {
-     "name": "Олива",
-     "hex": "#7C8461",
-     "note": "текстиль"
     }
    ],
    "materials": {
@@ -1264,6 +1482,37 @@ window.GUIDE_DATA = {
     },
     "014.jpg": {
      "with": "005.jpg"
+    },
+    "001.jpg": {
+     "like": "класно"
+    },
+    "002.jpg": {
+     "like": "класно"
+    },
+    "003.jpg": {
+     "like": "класно",
+     "dislike": "оливковий колір"
+    },
+    "004.jpg": {
+     "like": "класно"
+    },
+    "005.jpg": {
+     "like": "гарно, підійде дитині будь-якої статі"
+    },
+    "006.jpg": {
+     "like": "гарно"
+    },
+    "007.jpg": {
+     "like": "гарно"
+    },
+    "009.jpg": {
+     "like": "гарно"
+    },
+    "011.jpg": {
+     "like": "гарно"
+    },
+    "013.jpg": {
+     "like": "гарно"
     }
    }
   },
@@ -1288,6 +1537,9 @@ window.GUIDE_DATA = {
      "Перфопанель для навушників і дрібниць",
      "Рослини",
      "Мʼякий блакитний диван з круглим горіховим столиком"
+    ],
+    "dislikes": [
+     "Малий столик: потрібен великий стіл"
     ]
    },
    "palette": [
@@ -1331,7 +1583,24 @@ window.GUIDE_DATA = {
     "Підсвітка рейок і полиць",
     "Настільна лампа",
     "Бра"
-   ]
+   ],
+   "photoOverrides": {
+    "001.jpg": {
+     "like": "дошка Skadis, великий стіл"
+    },
+    "002.jpg": {
+     "like": "рейлінги, великий стіл"
+    },
+    "004.jpg": {
+     "like": "гарно"
+    },
+    "005.jpg": {
+     "like": "гарно"
+    },
+    "007.jpg": {
+     "dislike": "малий столик"
+    }
+   }
   },
   "vanna": {
    "summary": [
@@ -1354,6 +1623,9 @@ window.GUIDE_DATA = {
      "Ніші з підсвіткою для полиць",
      "Дзеркало з підсвіткою",
      "Змішувачі латунні або чорні: є обидва"
+    ],
+    "dislikes": [
+     "Надто просто"
     ]
    },
    "palette": [
@@ -1401,6 +1673,17 @@ window.GUIDE_DATA = {
    "photoOverrides": {
     "005.jpg": {
      "with": "004.jpg"
+    },
+    "001.jpg": {
+     "like": "гарно"
+    },
+    "003.jpg": {
+     "like": "гарно",
+     "dislike": "надто просто"
+    },
+    "004.jpg": {
+     "like": "гарно",
+     "dislike": "надто просто"
     }
    }
   },
@@ -1471,37 +1754,19 @@ window.GUIDE_DATA = {
  "photos": {
   "peredpokii": [
    {
-    "file": "001.jpg",
-    "path": "001.jpg",
-    "zone": null,
-    "src": "rooms/peredpokii/photos/001.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
     "file": "002.jpg",
     "path": "002.jpg",
     "zone": null,
     "src": "rooms/peredpokii/photos/002.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "003.jpg",
-    "path": "003.jpg",
-    "zone": null,
-    "src": "rooms/peredpokii/photos/003.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарні кольори, класна плитка, місце, щоб сісти"
+    ],
+    "dislikes": [
+     "шнурочки на ручках дверей, мушля в дзеркалі"
+    ]
    },
    {
     "file": "004.jpg",
@@ -1511,8 +1776,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [],
+    "note": "Такого акцентного входу в нас не вийде: треба підібрати гарний килимок."
    },
    {
     "file": "005.jpg",
@@ -1522,7 +1790,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "колір дерева, велике дзеркало, цікавий столик, лампа й люстра"
+    ],
     "dislikes": []
    },
    {
@@ -1533,7 +1803,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "лавочка і картина"
+    ],
     "dislikes": []
    },
    {
@@ -1543,9 +1815,13 @@ window.GUIDE_DATA = {
     "src": "rooms/peredpokii/photos/007.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "двері, підсвітка, люстри"
+    ],
+    "dislikes": [
+     "усе в одному тоні, хочеться трохи акцентів"
+    ]
    },
    {
     "file": "008.jpg",
@@ -1555,8 +1831,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
+    "likes": [
+     "гарно все"
+    ],
+    "dislikes": [],
+    "favorite": true
    },
    {
     "file": "009.jpg",
@@ -1565,9 +1844,13 @@ window.GUIDE_DATA = {
     "src": "rooms/peredpokii/photos/009.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "кольори"
+    ],
+    "dislikes": [
+     "простенька люстра"
+    ]
    },
    {
     "file": "010.jpg",
@@ -1576,9 +1859,13 @@ window.GUIDE_DATA = {
     "src": "rooms/peredpokii/photos/010.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "кольори"
+    ],
+    "dislikes": [
+     "без акцентів, забагато білого"
+    ]
    },
    {
     "file": "011.jpg",
@@ -1588,27 +1875,27 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
+    "likes": [
+     "подобається все"
+    ],
+    "dislikes": [],
+    "favorite": true
    }
   ],
   "zal": [
    {
-    "file": "003.jpg",
-    "path": "kukhnia/003.jpg",
+    "file": "004.jpg",
+    "path": "kukhnia/004.jpg",
     "zone": "kukhnia",
-    "src": "rooms/zal/photos/kukhnia/003.jpg",
+    "src": "rooms/zal/photos/kukhnia/004.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
-    "more": [
-     {
-      "file": "004.jpg",
-      "path": "kukhnia/004.jpg",
-      "src": "rooms/zal/photos/kukhnia/004.jpg"
-     }
+    "group": "mixed",
+    "likes": [
+     "острів, люстра, поєднання кольорів"
+    ],
+    "dislikes": [
+     "надто темне дерево, некрасива колона"
     ]
    },
    {
@@ -1618,9 +1905,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/kukhnia/006.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "подобається все"
+    ],
+    "dislikes": [
+     "мало кольору"
+    ]
    },
    {
     "file": "007.jpg",
@@ -1629,9 +1920,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/kukhnia/007.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "верх кухні"
+    ],
+    "dislikes": [
+     "колір дерева, дрібна плитка на фартусі, хакі"
+    ]
    },
    {
     "file": "008.jpg",
@@ -1641,7 +1936,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -1652,8 +1949,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "дуже гарно"
+    ],
     "dislikes": [],
+    "favorite": true,
     "more": [
      {
       "file": "013.jpg",
@@ -1669,20 +1969,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/kukhnia/014.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "017.jpg",
-    "path": "kukhnia/017.jpg",
-    "zone": "kukhnia",
-    "src": "rooms/zal/photos/kukhnia/017.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "лампа, крісло"
+    ],
+    "dislikes": [
+     "усе в одному тоні"
+    ]
    },
    {
     "file": "018.jpg",
@@ -1691,9 +1984,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/kukhnia/018.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "лампа, крісло, колір дерева"
+    ],
+    "dislikes": [
+     "усе в одному тоні"
+    ],
     "more": [
      {
       "file": "019.jpg",
@@ -1709,9 +2006,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/kukhnia/020.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "занадто ідеально, хочеться більше життя"
+    ]
    },
    {
     "file": "024.jpg",
@@ -1721,8 +2022,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "дуже подобається"
+    ],
     "dislikes": [],
+    "favorite": true,
     "more": [
      {
       "file": "025.jpg",
@@ -1738,20 +2042,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/001.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "002.jpg",
-    "path": "vitalnia/002.jpg",
-    "zone": "vitalnia",
-    "src": "rooms/zal/photos/vitalnia/002.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "столик, наповнення, акценти, які легко змінити"
+    ],
+    "dislikes": [
+     "занадто однотонно"
+    ]
    },
    {
     "file": "005.jpg",
@@ -1760,9 +2057,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/005.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "подобається все"
+    ],
+    "dislikes": [
+     "щось дивне на стелі"
+    ]
    },
    {
     "file": "009.jpg",
@@ -1771,9 +2072,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/009.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "акценти, які легко замінити, цікаві меблі кухні"
+    ],
+    "dislikes": [
+     "мармуровий столик"
+    ],
     "more": [
      {
       "file": "010.jpg",
@@ -1789,9 +2094,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/011.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "забагато білого, дрібна плитка"
+    ]
    },
    {
     "file": "015.jpg",
@@ -1800,9 +2109,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/015.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "однотонно, саме ця картина"
+    ]
    },
    {
     "file": "016.jpg",
@@ -1811,9 +2124,13 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/016.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "хочеться акцентів"
+    ]
    },
    {
     "file": "021.jpg",
@@ -1823,29 +2140,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "022.jpg",
-    "path": "vitalnia/022.jpg",
-    "zone": "vitalnia",
-    "src": "rooms/zal/photos/vitalnia/022.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "023.jpg",
-    "path": "vitalnia/023.jpg",
-    "zone": "vitalnia",
-    "src": "rooms/zal/photos/vitalnia/023.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "крісло, килим"
+    ],
     "dislikes": []
    },
    {
@@ -1856,22 +2153,13 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "красиво"
+    ],
     "dislikes": []
    }
   ],
   "gostova": [
-   {
-    "file": "001.jpg",
-    "path": "001.jpg",
-    "zone": null,
-    "src": "rooms/gostova/photos/001.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
    {
     "file": "002.jpg",
     "path": "002.jpg",
@@ -1880,7 +2168,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "стіл, дзеркало, лампа"
+    ],
     "dislikes": []
    },
    {
@@ -1891,14 +2181,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "затишно, класна рослина"
+    ],
     "dislikes": [],
     "more": [
-     {
-      "file": "005.jpg",
-      "path": "005.jpg",
-      "src": "rooms/gostova/photos/005.jpg"
-     },
      {
       "file": "006.jpg",
       "path": "006.jpg",
@@ -1907,26 +2194,19 @@ window.GUIDE_DATA = {
     ]
    },
    {
-    "file": "004.jpg",
-    "path": "004.jpg",
-    "zone": null,
-    "src": "rooms/gostova/photos/004.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
     "file": "007.jpg",
     "path": "007.jpg",
     "zone": null,
     "src": "rooms/gostova/photos/007.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "незвично, якраз для гостьової; картина, лампа, ліжко, кольори"
+    ],
+    "dislikes": [
+     "стіна, стеля"
+    ],
     "more": [
      {
       "file": "008.jpg",
@@ -1943,18 +2223,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "010.jpg",
-    "path": "010.jpg",
-    "zone": null,
-    "src": "rooms/gostova/photos/010.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "гарна гостьова спальня"
+    ],
     "dislikes": []
    },
    {
@@ -1965,7 +2236,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "задня стінка"
+    ],
     "dislikes": []
    },
    {
@@ -1975,9 +2248,13 @@ window.GUIDE_DATA = {
     "src": "rooms/gostova/photos/012.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "усе класно, навіть хакі тут гарно"
+    ],
+    "dislikes": [
+     "задивна лампа"
+    ],
     "more": [
      {
       "file": "013.jpg",
@@ -1993,9 +2270,13 @@ window.GUIDE_DATA = {
     "src": "rooms/gostova/photos/014.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "трохи забагато акцентів"
+    ]
    },
    {
     "file": "015.jpg",
@@ -2004,9 +2285,13 @@ window.GUIDE_DATA = {
     "src": "rooms/gostova/photos/015.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "затишно"
+    ],
+    "dislikes": [
+     "надто просто"
+    ]
    },
    {
     "file": "016.jpg",
@@ -2016,29 +2301,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "017.jpg",
-    "path": "017.jpg",
-    "zone": null,
-    "src": "rooms/gostova/photos/017.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "018.jpg",
-    "path": "018.jpg",
-    "zone": null,
-    "src": "rooms/gostova/photos/018.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2049,7 +2314,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "класне"
+    ],
     "dislikes": []
    },
    {
@@ -2059,41 +2326,31 @@ window.GUIDE_DATA = {
     "src": "rooms/gostova/photos/020.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "дуже класно"
+    ],
+    "dislikes": [
+     "сюди б цікавішу картину"
+    ]
    },
    {
-    "file": "021.jpg",
-    "path": "021.jpg",
+    "file": "022.jpg",
+    "path": "022.jpg",
     "zone": null,
-    "src": "rooms/gostova/photos/021.jpg",
+    "src": "rooms/gostova/photos/022.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
-    "more": [
-     {
-      "file": "022.jpg",
-      "path": "022.jpg",
-      "src": "rooms/gostova/photos/022.jpg"
-     }
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "жовта стіна і лампа"
     ]
    }
   ],
   "tualet": [
-   {
-    "file": "001.jpg",
-    "path": "001.jpg",
-    "zone": null,
-    "src": "rooms/tualet/photos/001.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
    {
     "file": "002.jpg",
     "path": "002.jpg",
@@ -2177,17 +2434,6 @@ window.GUIDE_DATA = {
       "src": "rooms/tualet/photos/009.jpg"
      }
     ]
-   },
-   {
-    "file": "010.jpg",
-    "path": "010.jpg",
-    "zone": null,
-    "src": "rooms/tualet/photos/010.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
    }
   ],
   "skhody": [
@@ -2196,17 +2442,6 @@ window.GUIDE_DATA = {
     "path": "001.jpg",
     "zone": null,
     "src": "rooms/skhody/photos/001.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "002.jpg",
-    "path": "002.jpg",
-    "zone": null,
-    "src": "rooms/skhody/photos/002.jpg",
     "caption": "",
     "segments": [],
     "group": "like",
@@ -2234,7 +2469,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "кольори"
+    ],
     "dislikes": []
    },
    {
@@ -2245,7 +2482,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "кольори"
+    ],
     "dislikes": []
    },
    {
@@ -2256,15 +2495,10 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": [],
-    "more": [
-     {
-      "file": "005.jpg",
-      "path": "garderob/005.jpg",
-      "src": "rooms/spalnia/photos/garderob/005.jpg"
-     }
-    ]
+    "likes": [
+     "кольори"
+    ],
+    "dislikes": []
    },
    {
     "file": "004.jpg",
@@ -2274,7 +2508,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "кольори"
+    ],
     "dislikes": []
    },
    {
@@ -2285,7 +2521,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "класне крісло"
+    ],
     "dislikes": []
    },
    {
@@ -2296,7 +2534,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "крісло, стіл, лампа"
+    ],
     "dislikes": []
    },
    {
@@ -2307,18 +2547,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "004.jpg",
-    "path": "robche-mistse/004.jpg",
-    "zone": "robche-mistse",
-    "src": "rooms/spalnia/photos/robche-mistse/004.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "затишно"
+    ],
     "dislikes": []
    },
    {
@@ -2329,7 +2560,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "крісло"
+    ],
     "dislikes": []
    },
    {
@@ -2340,7 +2573,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "крісло"
+    ],
     "dislikes": []
    },
    {
@@ -2350,15 +2585,14 @@ window.GUIDE_DATA = {
     "src": "rooms/spalnia/photos/spalnia/002.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "скляні двері в гардероб, монотонно"
+    ],
     "more": [
-     {
-      "file": "017.jpg",
-      "path": "spalnia/017.jpg",
-      "src": "rooms/spalnia/photos/spalnia/017.jpg"
-     },
      {
       "file": "018.jpg",
       "path": "spalnia/018.jpg",
@@ -2378,9 +2612,13 @@ window.GUIDE_DATA = {
     "src": "rooms/spalnia/photos/spalnia/003.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "дивні люстри"
+    ],
     "more": [
      {
       "file": "004.jpg",
@@ -2390,37 +2628,17 @@ window.GUIDE_DATA = {
     ]
    },
    {
-    "file": "005.jpg",
-    "path": "spalnia/005.jpg",
-    "zone": "spalnia",
-    "src": "rooms/spalnia/photos/spalnia/005.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
     "file": "006.jpg",
     "path": "spalnia/006.jpg",
     "zone": "spalnia",
     "src": "rooms/spalnia/photos/spalnia/006.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
+    "group": "dislike",
     "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "007.jpg",
-    "path": "spalnia/007.jpg",
-    "zone": "spalnia",
-    "src": "rooms/spalnia/photos/spalnia/007.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "dislikes": [
+     "не подобається"
+    ]
    },
    {
     "file": "008.jpg",
@@ -2430,7 +2648,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2440,9 +2660,13 @@ window.GUIDE_DATA = {
     "src": "rooms/spalnia/photos/spalnia/009.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "низьке ліжко"
+    ]
    },
    {
     "file": "010.jpg",
@@ -2451,9 +2675,13 @@ window.GUIDE_DATA = {
     "src": "rooms/spalnia/photos/spalnia/010.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "гарно все"
+    ],
+    "dislikes": [
+     "сіра стіна (не подобається Христі)"
+    ],
     "more": [
      {
       "file": "011.jpg",
@@ -2463,32 +2691,20 @@ window.GUIDE_DATA = {
     ]
    },
    {
-    "file": "012.jpg",
-    "path": "spalnia/012.jpg",
+    "file": "014.jpg",
+    "path": "spalnia/014.jpg",
     "zone": "spalnia",
-    "src": "rooms/spalnia/photos/spalnia/012.jpg",
+    "src": "rooms/spalnia/photos/spalnia/014.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "013.jpg",
-    "path": "spalnia/013.jpg",
-    "zone": "spalnia",
-    "src": "rooms/spalnia/photos/spalnia/013.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "звичайно, але класно"
+    ],
+    "dislikes": [
+     "хочеться акценту"
+    ],
     "more": [
-     {
-      "file": "014.jpg",
-      "path": "spalnia/014.jpg",
-      "src": "rooms/spalnia/photos/spalnia/014.jpg"
-     },
      {
       "file": "015.jpg",
       "path": "spalnia/015.jpg",
@@ -2503,9 +2719,13 @@ window.GUIDE_DATA = {
     "src": "rooms/spalnia/photos/spalnia/016.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "низьке ліжко"
+    ]
    },
    {
     "file": "020.jpg",
@@ -2515,7 +2735,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2526,7 +2748,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2543,7 +2767,7 @@ window.GUIDE_DATA = {
     ],
     "group": "like",
     "likes": [
-     "дзеркало в спальні ❤️"
+     "дзеркало в спальні ❤️ і лампа"
     ],
     "dislikes": [],
     "favorite": true
@@ -2558,7 +2782,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "класно"
+    ],
     "dislikes": []
    },
    {
@@ -2569,7 +2795,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "класно"
+    ],
     "dislikes": []
    },
    {
@@ -2579,9 +2807,13 @@ window.GUIDE_DATA = {
     "src": "rooms/dytiacha/photos/003.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "класно"
+    ],
+    "dislikes": [
+     "оливковий колір"
+    ]
    },
    {
     "file": "004.jpg",
@@ -2591,7 +2823,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "класно"
+    ],
     "dislikes": []
    },
    {
@@ -2602,7 +2836,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно, підійде дитині будь-якої статі"
+    ],
     "dislikes": [],
     "more": [
      {
@@ -2620,7 +2856,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2631,18 +2869,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "008.jpg",
-    "path": "008.jpg",
-    "zone": null,
-    "src": "rooms/dytiacha/photos/008.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2653,7 +2882,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": [],
     "more": [
      {
@@ -2671,7 +2902,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": [],
     "more": [
      {
@@ -2689,7 +2922,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    }
   ],
@@ -2702,7 +2937,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "дошка Skadis, великий стіл"
+    ],
     "dislikes": []
    },
    {
@@ -2713,7 +2950,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "рейлінги, великий стіл"
+    ],
     "dislikes": []
    },
    {
@@ -2735,7 +2974,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2746,18 +2987,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "006.jpg",
-    "path": "006.jpg",
-    "zone": null,
-    "src": "rooms/kabinet/photos/006.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2767,9 +2999,11 @@ window.GUIDE_DATA = {
     "src": "rooms/kabinet/photos/007.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
+    "group": "dislike",
     "likes": [],
-    "dislikes": []
+    "dislikes": [
+     "малий столик"
+    ]
    }
   ],
   "vanna": [
@@ -2781,18 +3015,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "002.jpg",
-    "path": "002.jpg",
-    "zone": null,
-    "src": "rooms/vanna/photos/002.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2802,9 +3027,13 @@ window.GUIDE_DATA = {
     "src": "rooms/vanna/photos/003.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": []
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "надто просто"
+    ]
    },
    {
     "file": "004.jpg",
@@ -2813,9 +3042,13 @@ window.GUIDE_DATA = {
     "src": "rooms/vanna/photos/004.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
-    "likes": [],
-    "dislikes": [],
+    "group": "mixed",
+    "likes": [
+     "гарно"
+    ],
+    "dislikes": [
+     "надто просто"
+    ],
     "more": [
      {
       "file": "005.jpg",

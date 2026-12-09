@@ -27,7 +27,10 @@
       var items = [];
       (d.photos[r.slug] || []).forEach(function (p) {
         var n = items.length + 1;
-        items.push({ src: p.src, n: n, caption: p.caption || '', zone: zones[p.zone] || '' });
+        var said = [];
+        if ((p.likes || []).length) said.push('+ ' + p.likes.join(', '));
+        if ((p.dislikes || []).length) said.push('− ' + p.dislikes.join(', '));
+        items.push({ src: p.src, n: n, caption: said.join('  ') || p.caption || '', zone: zones[p.zone] || '' });
         (p.more || []).forEach(function (m) {
           items.push({ src: m.src, n: items.length + 1, caption: 'інший ракурс фото ' + n, zone: zones[p.zone] || '' });
         });
