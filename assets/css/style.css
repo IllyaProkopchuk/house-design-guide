@@ -950,3 +950,13 @@ main.wrap { padding-top: 56px; padding-bottom: 110px; }
   .rv-bar { gap: 8px; position: static; }
   .rv-actions .btn { flex: 1; text-align: center; }
 }
+
+/* ---------- Головне про стиль (головна) ---------- */
+.style-core { margin-top: 28px; max-width: 760px; padding: 22px 26px; background: var(--brass-tint); border-left: 4px solid var(--brass); }
+.style-core h2 { font-size: clamp(1.35rem, 2.6vw, 1.7rem); margin-bottom: .4em; }
+.style-core p { margin: 0 0 12px; }
+.style-core ul { margin: 0 0 14px; padding-left: 1.2em; display: grid; gap: 6px; }
+.style-core-accents { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.style-core-accents span { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-weight: 600; }
+.style-core-accents b { font-weight: 500; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: .95rem; }
+@media (max-width: 560px) { .style-core { padding: 18px 18px; } }
