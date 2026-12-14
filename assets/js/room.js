@@ -88,7 +88,13 @@
     var fTitle = has(c.furniture) && !has(c.lighting) ? 'Меблі' : !has(c.furniture) && has(c.lighting) ? 'Світло' : 'Меблі й світло';
     if (cols.length) html.push(section(++num, 'furniture', fTitle, '<div class="two-col">' + cols.join('') + '</div>'));
 
-    // 5. Референси
+    // 5. ТЗ
+    if ((c.tz || []).length) html.push(section(++num, 'tz', 'ТЗ',
+      '<div class="about-grid">' + c.tz.map(function (g) {
+        return '<div class="about-card"><h3>' + esc(g.title) + '</h3>' + list(g.items) + '</div>';
+      }).join('') + '</div>', '<a class="no-print" href="' + ROOT + 'tz/index.html">Усе ТЗ →</a>'));
+
+    // 6. Референси
     html.push(section(++num, 'refs', 'Референси', galleryHTML(d.photos[slug] || []) + rendersHTML(d.renders[slug] || [])));
 
     var idx = d.rooms.indexOf(room), n = d.rooms.length;

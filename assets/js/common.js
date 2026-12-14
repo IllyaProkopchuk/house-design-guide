@@ -118,7 +118,7 @@
   function loadGuide(root, roomSlug) {
     var b = window.GUIDE_DATA || null;
     var d = b ? {
-      site: b.site, rooms: b.rooms, palette: b.palette, taste: b.taste, about: b.about,
+      site: b.site, rooms: b.rooms, palette: b.palette, taste: b.taste, about: b.about, tz: b.tz,
       content: b.content || {}, photos: b.photos || {}, renders: b.renders || {},
       generatedAt: b.generatedAt, source: 'bundle'
     } : null;
