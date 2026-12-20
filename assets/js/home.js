@@ -75,13 +75,6 @@
         '<dt>Референси</dt><dd>' + (refs ? refs : 'поки немає') + '</dd></dl></a></li>';
     }).join('');
 
-    var pal = d.palette || {};
-    $('palette-note').textContent = pal.note || '';
-    $('palette').innerHTML = (pal.colors || []).map(function (c) {
-      return '<li class="swatch"><div class="swatch-chip" style="background:' + esc(c.hex) + '"></div>' +
-        '<b>' + esc(c.name) + '</b><code>' + esc(c.hex) + '</code><span>' + esc(c.role || '') + '</span></li>';
-    }).join('');
-
     var st = (d.taste || {}).styles || {};
     if (st.title) $('styles-title').textContent = st.title;
     $('styles-note').textContent = st.note || '';

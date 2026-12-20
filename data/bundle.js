@@ -1,6 +1,6 @@
 // Згенеровано build.mjs — не редагуйте вручну. Джерело: data/*.json і rooms/*/
 window.GUIDE_DATA = {
- "generatedAt": "2026-12-20T11:45:26.447Z",
+ "generatedAt": "2026-12-20T12:51:11.756Z",
  "site": {
   "title": "Візуальний гід по дизайну будинку",
   "plans": [
@@ -1108,8 +1108,7 @@ window.GUIDE_DATA = {
       "dislikes": [
        "Занадто однотонно",
        "Забагато білого",
-       "Дрібна плитка",
-       "Мармуровий журнальний столик"
+       "Дрібна плитка"
       ]
      },
      {
@@ -1257,8 +1256,7 @@ window.GUIDE_DATA = {
      "dislike": "щось дивне на стелі"
     },
     "vitalnia/009.jpg": {
-     "like": "акценти, які легко замінити, цікаві меблі кухні",
-     "dislike": "мармуровий столик"
+     "like": "акценти, які легко замінити, цікаві меблі кухні"
     },
     "vitalnia/011.jpg": {
      "like": "гарно",
@@ -1502,6 +1500,26 @@ window.GUIDE_DATA = {
     "Підсвітка ніші"
    ],
    "photoOverrides": {
+    "002.jpg": {
+     "like": "Просто і гарно"
+    },
+    "004.jpg": {
+     "like": "Гарна ідея для лотка, гарні змішувачі, гарна плитка"
+    },
+    "005.jpg": {
+     "like": "Гарна плитка, столик, гарне поєднання кольорів"
+    },
+    "006.jpg": {
+     "like": "Гарні кольори, цікаве світло"
+    },
+    "007.jpg": {
+     "like": "Все гарно",
+     "favorite": true
+    },
+    "008.jpg": {
+     "like": "Все гарно!!!! Цікавий колір лампи",
+     "favorite": true
+    },
     "009.jpg": {
      "with": "008.jpg"
     }
@@ -1557,7 +1575,15 @@ window.GUIDE_DATA = {
    "lighting": [
     "Світлодіодна підсвітка сходинок або стіни",
     "Вертикальна світлова лінія"
-   ]
+   ],
+   "photoOverrides": {
+    "001.jpg": {
+     "like": "Все подобається"
+    },
+    "003.jpg": {
+     "dislike": "Не подобається колір дерева і світло"
+    }
+   }
   },
   "spalnia": {
    "tz": [
@@ -2143,6 +2169,12 @@ window.GUIDE_DATA = {
     "Дзеркало з підсвіткою"
    ],
    "photoOverrides": {
+    "006.jpg": {
+     "like": "Просто і гарно"
+    },
+    "007.jpg": {
+     "like": "Гарна плитка, шторка, змішувач"
+    },
     "005.jpg": {
      "with": "004.jpg"
     },
@@ -2563,13 +2595,11 @@ window.GUIDE_DATA = {
     "src": "rooms/zal/photos/vitalnia/009.jpg",
     "caption": "",
     "segments": [],
-    "group": "mixed",
+    "group": "like",
     "likes": [
      "акценти, які легко замінити, цікаві меблі кухні"
     ],
-    "dislikes": [
-     "мармуровий столик"
-    ],
+    "dislikes": [],
     "more": [
      {
       "file": "010.jpg",
@@ -2850,18 +2880,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
-   },
-   {
-    "file": "003.jpg",
-    "path": "003.jpg",
-    "zone": null,
-    "src": "rooms/tualet/photos/003.jpg",
-    "caption": "",
-    "segments": [],
-    "group": "like",
-    "likes": [],
+    "likes": [
+     "Просто і гарно"
+    ],
     "dislikes": []
    },
    {
@@ -2872,7 +2893,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "Гарна ідея для лотка, гарні змішувачі, гарна плитка"
+    ],
     "dislikes": []
    },
    {
@@ -2883,7 +2906,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "Гарна плитка, столик, гарне поєднання кольорів"
+    ],
     "dislikes": []
    },
    {
@@ -2894,7 +2919,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "Гарні кольори, цікаве світло"
+    ],
     "dislikes": []
    },
    {
@@ -2905,8 +2932,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
-    "dislikes": []
+    "likes": [
+     "Все гарно"
+    ],
+    "dislikes": [],
+    "favorite": true
    },
    {
     "file": "008.jpg",
@@ -2916,8 +2946,11 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "Все гарно!!!! Цікавий колір лампи"
+    ],
     "dislikes": [],
+    "favorite": true,
     "more": [
      {
       "file": "009.jpg",
@@ -2936,7 +2969,9 @@ window.GUIDE_DATA = {
     "caption": "",
     "segments": [],
     "group": "like",
-    "likes": [],
+    "likes": [
+     "Все подобається"
+    ],
     "dislikes": []
    },
    {
@@ -2946,9 +2981,11 @@ window.GUIDE_DATA = {
     "src": "rooms/skhody/photos/003.jpg",
     "caption": "",
     "segments": [],
-    "group": "like",
+    "group": "dislike",
     "likes": [],
-    "dislikes": []
+    "dislikes": [
+     "Не подобається колір дерева і світло"
+    ]
    }
   ],
   "spalnia": [
@@ -3547,6 +3584,32 @@ window.GUIDE_DATA = {
       "src": "rooms/vanna/photos/005.jpg"
      }
     ]
+   },
+   {
+    "file": "006.jpg",
+    "path": "006.jpg",
+    "zone": null,
+    "src": "rooms/vanna/photos/006.jpg",
+    "caption": "",
+    "segments": [],
+    "group": "like",
+    "likes": [
+     "Просто і гарно"
+    ],
+    "dislikes": []
+   },
+   {
+    "file": "007.jpg",
+    "path": "007.jpg",
+    "zone": null,
+    "src": "rooms/vanna/photos/007.jpg",
+    "caption": "",
+    "segments": [],
+    "group": "like",
+    "likes": [
+     "Гарна плитка, шторка, змішувач"
+    ],
+    "dislikes": []
    }
   ],
   "pralnia": [
@@ -3650,7 +3713,56 @@ window.GUIDE_DATA = {
  "renders": {
   "peredpokii": [],
   "zal": [],
-  "gostova": [],
+  "gostova": [
+   {
+    "file": "olive-walnut.png",
+    "path": "olive-walnut.png",
+    "zone": null,
+    "src": "rooms/gostova/renders/olive-walnut.png",
+    "caption": "olive-walnut",
+    "segments": [
+     {
+      "text": "olive-walnut",
+      "tone": "neutral"
+     }
+    ],
+    "group": "neutral",
+    "likes": [],
+    "dislikes": []
+   },
+   {
+    "file": "olive-walnut-herringbone.png",
+    "path": "olive-walnut-herringbone.png",
+    "zone": null,
+    "src": "rooms/gostova/renders/olive-walnut-herringbone.png",
+    "caption": "olive-walnut-herringbone",
+    "segments": [
+     {
+      "text": "olive-walnut-herringbone",
+      "tone": "neutral"
+     }
+    ],
+    "group": "neutral",
+    "likes": [],
+    "dislikes": []
+   },
+   {
+    "file": "olive-walnut-plan.png",
+    "path": "olive-walnut-plan.png",
+    "zone": null,
+    "src": "rooms/gostova/renders/olive-walnut-plan.png",
+    "caption": "olive-walnut-plan",
+    "segments": [
+     {
+      "text": "olive-walnut-plan",
+      "tone": "neutral"
+     }
+    ],
+    "group": "neutral",
+    "likes": [],
+    "dislikes": []
+   }
+  ],
   "tualet": [],
   "skhody": [],
   "spalnia": [],

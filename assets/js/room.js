@@ -9,13 +9,6 @@
   G.loadGuide(ROOT, slug).then(render, function () { G.loadError(app, ROOT); });
 
   function empty(text) { return '<p class="empty">' + esc(text || 'Ще не визначено.') + '</p>'; }
-  function briefHTML(likes, dislikes) {
-    // Порожню колонку не показуємо: якщо «чого не хочемо» ще немає, лишається тільки «що подобається».
-    var cols = [];
-    if ((likes || []).length) cols.push('<div class="brief-like"><h3>✓ Що подобається</h3>' + list(likes) + '</div>');
-    if ((dislikes || []).length) cols.push('<div class="brief-dislike"><h3>✕ Чого не хочемо</h3>' + list(dislikes) + '</div>');
-    return cols.length ? '<div class="' + (cols.length > 1 ? 'two-col ' : '') + 'brief">' + cols.join('') + '</div>' : '';
-  }
   function list(items, emptyText) {
     if (items && !Array.isArray(items) && typeof items === 'object') {
       var keys = Object.keys(items);
@@ -40,62 +33,22 @@
     ZONES = c.zones || [];
     document.title = room.name + ' · Візуальний гід будинку';
 
-    var style = c.style || {};
-    var mat = c.materials || {};
     var html = [];
 
     html.push('<header class="room-head"><h1>' + esc(room.name) + '</h1>' + (room.note ? '<p class="room-note">' + esc(room.note) + '</p>' : '') + '</header>');
 
-    // Головне коротко: 3–4 рядки, які можна прочитати за кілька секунд
-    if ((c.summary || []).length) {
-      html.push('<section class="room-summary" aria-label="Головне коротко"><h2>Головне коротко</h2><ul>' +
-        c.summary.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></section>');
-    }
-
     html.push('<div class="room-layout"><div class="room-body">');
 
     // Порожні розділи не показуємо, нумерація автоматична.
-    // 1. Стиль і настрій
-    var hasStyle = (style.directions || []).length || style.mood || (style.likes || []).length || (style.dislikes || []).length || (style.sections || []).length;
     var num = 0;
-    if (hasStyle) html.push(section(++num, 'style', 'Стиль і настрій',
-      ((style.directions || []).length ? '<ul class="chips">' + style.directions.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' : '') +
-      (style.mood ? '<p>' + esc(style.mood) + '</p>' : '') +
-      briefHTML(style.likes, style.dislikes) +
-      (style.sections || []).map(function (z) {
-        return '<h3 class="zone-title">' + esc(z.title) + '</h3>' + (z.mood ? '<p>' + esc(z.mood) + '</p>' : '') + briefHTML(z.likes, z.dislikes);
-      }).join('')));
+    // Референси
+    html.push(section(++num, 'refs', 'Референси', galleryHTML(d.photos[slug] || []) + rendersHTML(d.renders[slug] || [])));
 
-    // 2. Палітра
-    var pal = c.palette || [];
-    if (pal.length) html.push(section(++num, 'palette', 'Палітра',
-      '<ul class="swatches">' + pal.map(function (p) {
-        return '<li class="swatch"><div class="swatch-chip" style="background:' + esc(p.hex) + '"></div><b>' + esc(p.name) + '</b><code>' + esc(p.hex) + '</code><span>' + esc(p.note || '') + '</span></li>';
-      }).join('') + '</ul>'));
-
-    // 3. Матеріали
-    var matRows = [['Підлога', mat.floor], ['Стіни', mat.walls], ['Стеля', mat.ceiling]].filter(function (m) { return m[1] && String(m[1]).trim(); });
-    // Порожні «Матеріали» не показуємо взагалі
-    if (matRows.length) html.push(section(++num, 'materials', 'Матеріали',
-      '<dl class="kv">' + matRows.map(function (m) { return '<dt>' + m[0] + '</dt><dd>' + esc(m[1]) + '</dd>'; }).join('') + '</dl>'));
-
-    // 4. Меблі й світло
-    // Порожню колонку (меблі чи світло) не показуємо
-    var has = function (v) { return Array.isArray(v) ? v.length : v && Object.keys(v).length; };
-    var cols = [];
-    if (has(c.furniture)) cols.push('<div><h3>Меблі</h3>' + list(c.furniture) + '</div>');
-    if (has(c.lighting)) cols.push('<div><h3>Світло</h3>' + list(c.lighting) + '</div>');
-    var fTitle = has(c.furniture) && !has(c.lighting) ? 'Меблі' : !has(c.furniture) && has(c.lighting) ? 'Світло' : 'Меблі й світло';
-    if (cols.length) html.push(section(++num, 'furniture', fTitle, '<div class="two-col">' + cols.join('') + '</div>'));
-
-    // 5. ТЗ
+    // ТЗ
     if ((c.tz || []).length) html.push(section(++num, 'tz', 'ТЗ',
       '<div class="about-grid">' + c.tz.map(function (g) {
         return '<div class="about-card"><h3>' + esc(g.title) + '</h3>' + list(g.items) + '</div>';
       }).join('') + '</div>', '<a class="no-print" href="' + ROOT + 'tz/index.html">Усе ТЗ →</a>'));
-
-    // 6. Референси
-    html.push(section(++num, 'refs', 'Референси', galleryHTML(d.photos[slug] || []) + rendersHTML(d.renders[slug] || [])));
 
     var idx = d.rooms.indexOf(room), n = d.rooms.length;
     var prev = d.rooms[(idx - 1 + n) % n], nextRoom = d.rooms[(idx + 1) % n];
