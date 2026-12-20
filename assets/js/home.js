@@ -82,12 +82,7 @@
         '<b>' + esc(c.name) + '</b><code>' + esc(c.hex) + '</code><span>' + esc(c.role || '') + '</span></li>';
     }).join('');
 
-    var t = d.taste || {};
-    $('taste-intro').textContent = t.intro || '';
-    $('formula').innerHTML = (t.formula || []).map(function (f) {
-      return '<li><b>' + esc(f.title) + '</b><span>' + esc(f.text || '') + '</span></li>';
-    }).join('');
-    var st = t.styles || {};
+    var st = (d.taste || {}).styles || {};
     if (st.title) $('styles-title').textContent = st.title;
     $('styles-note').textContent = st.note || '';
     $('styles').innerHTML = (st.items || []).map(function (s) {
