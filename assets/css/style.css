@@ -1235,6 +1235,9 @@ main.wrap { padding-top: 64px; }
 @media (max-width: 719px) {
   .site-header .wrap { justify-content: center; padding-top: 10px; padding-bottom: 10px; }
   .site-nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  @media (max-width: 389px) {
+    .site-nav { display: grid; grid-template-columns: repeat(2, 1fr); border-radius: 22px; }
+  }
   .site-nav::-webkit-scrollbar { display: none; }
   .site-nav a { flex: 1 0 auto; text-align: center; white-space: nowrap; padding: 8px 9px; font-size: .76rem; }
   main.wrap { padding-top: 36px; }
@@ -1260,4 +1263,20 @@ main.wrap { padding-top: 64px; }
 }
   .site-header { position: static; }
   .style-core { background: none; color: var(--ink); box-shadow: none; border: 1px solid var(--line); }
+}
+
+/* Smart home */
+[data-page="smart-house"] #app { max-width: 900px; margin-inline: auto; }
+.smart-links { display: flex; gap: 24px; font-weight: 600; text-underline-offset: 5px; }
+.smart-zone { margin-top: 40px; scroll-margin-top: 20px; }
+.smart-zone > div { border-top: 1px solid var(--line); padding: 20px 0; }
+.smart-zone h3 { font-size: 1.2rem; margin: 0 0 10px; }
+.smart-zone ol { margin: 0; padding-left: 2em; }
+.smart-zone li { padding-left: .4em; }
+.smart-zone li::marker { color: var(--walnut-deep); font-weight: 600; }
+.smart-zone li + li, .smart-notes li + li { margin-top: .65em; }
+.smart-notes { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 16px; }
+.smart-notes summary { cursor: pointer; font-weight: 600; }
+@media (min-width: 800px) {
+  .smart-zone > div { display: grid; grid-template-columns: 27% 1fr; gap: 24px; }
 }

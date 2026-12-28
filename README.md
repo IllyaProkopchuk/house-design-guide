@@ -15,6 +15,7 @@ data/site.json           назва, плани поверхів (plans)
 data/rooms.json          кімнати і їхні зони на планах
 data/palette.json        загальна палітра будинку
 data/taste.json          формула смаку і стилі 2026
+data/smart-house.json   Смарт хауз, ідеї для двору й кімнат
 data/about.json          анкета
 data/bundle.js           генерується, не редагувати
 plan/                    зображення планів
