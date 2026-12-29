@@ -163,6 +163,7 @@ async function main() {
   const palette = await readJSON('data/palette.json');
   const taste = await readJSON('data/taste.json');
   const about = await readJSON('data/about.json');
+  const smartHouse = await readJSON('data/smart-house.json');
   const tz = await readJSON('data/tz.json');
   const template = await readFile(path.join(ROOT, 'templates/room.html'), 'utf8');
 
@@ -208,7 +209,7 @@ async function main() {
     }
   }
 
-  const bundle = { generatedAt: new Date().toISOString(), site, rooms, palette, taste, about, tz, content, photos, renders };
+  const bundle = { generatedAt: new Date().toISOString(), site, rooms, palette, taste, about, tz, smartHouse, content, photos, renders };
   await writeFile(
     path.join(ROOT, 'data/bundle.js'),
     '// Згенеровано build.mjs — не редагуйте вручну. Джерело: data/*.json і rooms/*/\n' +
